@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Literata, Nunito } from "next/font/google";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -12,10 +12,22 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const literata = Literata({
+  variable: "--font-literata",
+  subsets: ["latin", "cyrillic"],
+  display: "swap",
+});
+
+const nunito = Nunito({
+  variable: "--font-nunito",
+  subsets: ["latin", "cyrillic"],
+  display: "swap",
+});
+
 export const metadata: Metadata = {
-  title: "Ghost Assistant — Invisible AI copilot for technical interviews",
+  title: "Зошит з німецької",
   description:
-    "macOS interview copilot: dual audio + screenshot, invisible on Zoom/Meet screen share. Bring your own Gemini API key.",
+    "Спокійний тренажер: німецькі дієслова з прийменниками та іменникові сполучення. Українською, з прикладами.",
 };
 
 export default function RootLayout({
@@ -25,8 +37,8 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      lang="uk"
+      className={`${geistSans.variable} ${geistMono.variable} ${literata.variable} ${nunito.variable} h-full antialiased`}
     >
       <body className="min-h-full font-sans">{children}</body>
     </html>
