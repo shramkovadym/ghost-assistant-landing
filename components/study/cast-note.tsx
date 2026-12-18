@@ -15,10 +15,12 @@ export function MitunyaGag({ gag }: { gag: Gag | null }) {
       </span>
     );
   }
+  if (gag === "almost") return <span className="mitunya-gag mitunya-almost" aria-hidden>МАЙЖЕ</span>;
+  if (gag === "spill") return <span className="mitunya-gag mitunya-spill" aria-hidden>☕💧</span>;
+  if (gag === "faceplant") return <span className="mitunya-gag mitunya-faceplant" aria-hidden>🐱</span>;
+  if (gag === "crumple") return <span className="mitunya-gag mitunya-crumple" aria-hidden>ще раз</span>;
   if (gag === "peel") return <span className="mitunya-gag mitunya-peel" aria-hidden>🍌</span>;
-  if (gag === "scribble") return <span className="mitunya-gag mitunya-scribble" aria-hidden>~~~</span>;
-  if (gag === "balloon") return <span className="mitunya-gag mitunya-balloon" aria-hidden>ой</span>;
-  return <span className="mitunya-gag mitunya-slip" aria-hidden>🙃</span>;
+  return null;
 }
 
 export function CastNote({ cast }: { cast: CastLine | null }) {

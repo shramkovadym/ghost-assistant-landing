@@ -12,7 +12,7 @@ export const PRAISE = [
   "Мітюню, це було чисто, як свіжа сторінка.",
   "Браво. Кіт-коректор навіть не дістав червону ручку.",
   "Мітюня влучила, ніби знала цей рядок з пелюшок.",
-  "Ой, який акуратний відмінок. Тітка Датив аплодує чашкою.",
+  "Ой, який акуратний відмінок. Чашка сама знайшла блюдце.",
   "Ще трохи, і зошит поставить тобі п’ятірку чорнилом.",
   "Мітько, це не відповідь, це маленьке свято.",
   "Так тримати. Навіть шеф дедлайнів відклав годинник.",
@@ -34,7 +34,7 @@ export const MISSES = [
 ];
 
 export const HIT_GAGS = ["stamp", "coffee", "cat", "scraps", "crown"] as const;
-export const MISS_GAGS = ["peel", "scribble", "balloon", "slip"] as const;
+export const MISS_GAGS = ["almost", "spill", "faceplant", "crumple", "peel"] as const;
 export type Gag = (typeof HIT_GAGS)[number] | (typeof MISS_GAGS)[number];
 
 const AKK = new Set(["für", "um", "durch", "ohne", "gegen"]);
@@ -103,7 +103,7 @@ export function castFor(item: StudyItem | null, streak: number, timer: boolean):
       return { id: "akk", name: "Пан Аккузатив", line: "Куди без об’єкта?" };
     }
     if ([...preps].some((prep) => DAT.has(prep))) {
-      return { id: "dat", name: "Тітка Датив", line: "Спокійно, без драми." };
+      return { id: "dat", name: "Тітка Датив", line: "Датив — це кому і з ким. Чашка тітці, не в повітря." };
     }
   }
   if (streak >= 5) {
