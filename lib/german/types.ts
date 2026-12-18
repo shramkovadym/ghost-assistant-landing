@@ -28,4 +28,6 @@ export type ProgressState = {
   mistakes: Record<string, number>;
   known: string[];
   lists: CustomList[];
+  /** Correct answers in a row for an item, outside the review set. */
+  runs?: Record<string, number>;
 };

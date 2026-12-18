@@ -538,6 +538,35 @@ kbd {
   .study-bottom { display: none; }
 }
 
+.study-toast {
+  color: var(--study-ink);
+  font-size: 0.95rem;
+}
+
+.study-cast {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  margin-top: 0.75rem;
+  padding: 0.55rem 0.7rem;
+  border-radius: 14px;
+  background: var(--study-card);
+  border: 1px solid var(--study-line);
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+
+.study-cast-mark {
+  width: 32px;
+  height: 32px;
+  flex: none;
+}
+
+.study-cast-akk { background: var(--study-clay-soft); }
+.study-cast-dat { background: var(--study-pine-soft); }
+.study-cast-cat { background: var(--study-wash); }
+.study-cast-boss { background: #f8efd8; }
+
 @keyframes study-shake {
   0%, 100% { transform: translateX(0); }
   20% { transform: translateX(-6px); }

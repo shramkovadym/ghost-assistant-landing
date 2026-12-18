@@ -5,7 +5,7 @@ import { BrowseView } from "@/components/study/browse-view";
 import { ListsView } from "@/components/study/lists-view";
 import { PracticeView } from "@/components/study/practice-view";
 import { collocationItems, verbItems } from "@/lib/german/items";
-import { useStoredProgress, writeProgress } from "@/lib/german/progress";
+import { applyGrade, useMitunya, useSession, useStoredProgress, writeProgress } from "@/lib/german/progress";
 import type { CustomList } from "@/lib/german/types";
 
 type View = "verbs" | "nvv" | "practice" | "lists";
@@ -44,6 +44,8 @@ function useTheme() {
 export function StudyApp() {
   const [view, setView] = useState<View>("verbs");
   const [theme, setTheme] = useTheme();
+  const [mitunya, setMitunya] = useMitunya();
+  const session = useSession();
   const progress = useStoredProgress();
   const known = useMemo(() => new Set(progress.known), [progress.known]);
   const mistakeIds = useMemo(
@@ -63,19 +65,12 @@ export function StudyApp() {
     });
   }
 
-  function noteMistake(ids: string[]) {
-    const mistakes = { ...progress.mistakes };
-    for (const id of ids) mistakes[id] = (mistakes[id] ?? 0) + 1;
-    write({ ...progress, mistakes });
+  function grade(ids: string[], correct: boolean, review: boolean) {
+    write(applyGrade(progress, ids, correct, review));
   }
 
-  function noteSuccess(id: string) {
-    const count = progress.mistakes[id] ?? 0;
-    if (!count) return;
-    const mistakes = { ...progress.mistakes };
-    if (count <= 1) delete mistakes[id];
-    else mistakes[id] = count - 1;
-    write({ ...progress, mistakes });
+  function clearMistakes() {
+    write({ ...progress, mistakes: {}, runs: {} });
   }
 
   function saveList(list: CustomList) {
@@ -106,9 +101,15 @@ export function StudyApp() {
               </p>
             </div>
           </div>
-          <button type="button" className="study-ghost shrink-0" onClick={toggleTheme}>
-            {theme === "light" ? "Темна" : "Світла"}
-          </button>
+          <div className="flex shrink-0 flex-col items-end gap-2">
+            <button type="button" className="study-ghost" onClick={toggleTheme}>
+              {theme === "light" ? "Темна" : "Світла"}
+            </button>
+            <label className="inline-flex items-center gap-2 text-sm">
+              <input type="checkbox" checked={mitunya} onChange={(event) => setMitunya(event.target.checked)} />
+              Режим Мітюні
+            </label>
+          </div>
         </header>
 
         <nav className="mb-5 hidden gap-2 sm:flex" aria-label="Розділи">
@@ -137,8 +138,9 @@ export function StudyApp() {
             lists={progress.lists}
             known={known}
             mistakeIds={mistakeIds}
-            onMistake={noteMistake}
-            onSuccess={noteSuccess}
+            mitunya={mitunya}
+            onGrade={grade}
+            onClearMistakes={clearMistakes}
           />
         ) : null}
         {view === "lists" ? (
@@ -149,6 +151,8 @@ export function StudyApp() {
           {verbItems.length} дієслівних пар · {collocationItems.length} сполучень. Українські переклади й приклади написані
           для цього зошита, за списками Deutsch Perfekt і Deutschkurse Passau.
           {mistakeIds.length ? ` Помилок до повтору: ${mistakeIds.length}.` : ""}
+          {session.coffee > 0 ? ` Кави за сесію: ${session.coffee}.` : ""}
+          {mitunya && session.best >= 10 ? " Серія 10: Почесний Мітюня." : ""}
         </footer>
       </div>
 

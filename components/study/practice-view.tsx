@@ -1,7 +1,10 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { CastNote } from "@/components/study/cast-note";
+import { castFor, nextPraise, SOFT_MISS, type CastLine } from "@/lib/german/cheer";
 import { customItems } from "@/lib/german/items";
+import { addCoffee, noteSessionAnswer } from "@/lib/german/progress";
 import type { CustomList, StudyItem } from "@/lib/german/types";
 import { shuffle } from "@/lib/german/text";
 
@@ -94,16 +97,18 @@ export function PracticeView({
   lists,
   known,
   mistakeIds,
-  onMistake,
-  onSuccess,
+  mitunya,
+  onGrade,
+  onClearMistakes,
 }: {
   verbs: StudyItem[];
   collocations: StudyItem[];
   lists: CustomList[];
   known: Set<string>;
   mistakeIds: string[];
-  onMistake: (ids: string[]) => void;
-  onSuccess: (id: string) => void;
+  mitunya: boolean;
+  onGrade: (ids: string[], correct: boolean, review: boolean) => void;
+  onClearMistakes: () => void;
 }) {
   const [dataset, setDataset] = useState("verbs");
   const [mode, setMode] = useState<Mode>("prep");
@@ -114,6 +119,9 @@ export function PracticeView({
   const [seconds, setSeconds] = useState(0);
   const [quiz, setQuiz] = useState<QuizRound | null>(null);
   const [match, setMatch] = useState<MatchRound | null>(null);
+  const [cheer, setCheer] = useState<{ line: string; cast: CastLine | null } | null>(null);
+  const [confirmClear, setConfirmClear] = useState(false);
+  const review = dataset === "mistakes";
 
   const mistakeItems = useMemo(() => {
     const ids = new Set(mistakeIds);
@@ -161,6 +169,7 @@ export function PracticeView({
     }
     const ordered = shuffle(pool);
     setSeconds(0);
+    setCheer(null);
     if (nextMode === "match") {
       const cap = block === "mix" ? 12 : pool.length;
       const count = size === "all" ? Math.min(ordered.length, cap) : Math.min(size, ordered.length);
@@ -208,8 +217,13 @@ export function PracticeView({
     if (!quiz || quiz.status !== "idle" || quiz.done) return;
     const item = quiz.queue[quiz.index];
     const ok = choice === answerKey(item, mode);
-    if (ok) onSuccess(item.id);
-    else onMistake([item.id]);
+    onGrade([item.id], ok, review);
+    const session = noteSessionAnswer(ok);
+    setCheer(
+      mitunya
+        ? { line: ok ? nextPraise() : SOFT_MISS, cast: castFor(item, session.run, timerOn) }
+        : null,
+    );
     setQuiz({
       ...quiz,
       choice,
@@ -248,7 +262,9 @@ export function PracticeView({
       (item) => item.col1 === chosen[0].text && item.col2 === chosen[1].text && item.col3 === chosen[2].text,
     );
     if (!ok) {
-      onMistake(chosen.map((entry) => entry.itemId));
+      onGrade(chosen.map((entry) => entry.itemId), false, review);
+      noteSessionAnswer(false);
+      setCheer(mitunya ? { line: SOFT_MISS, cast: castFor(null, 0, timerOn) } : null);
       setMatch({ ...match, picked, shaking: true, wrong: match.wrong + 1 });
       return;
     }
@@ -257,7 +273,17 @@ export function PracticeView({
     const matched = match.items.find(
       (item) => item.col1 === chosen[0].text && item.col2 === chosen[1].text && item.col3 === chosen[2].text,
     );
-    if (matched) onSuccess(matched.id);
+    const finished = solved >= match.items.length;
+    if (matched) onGrade([matched.id], true, review);
+    if (finished) {
+      const clean = match.wrong === 0;
+      const session = clean ? noteSessionAnswer(true) : addCoffee();
+      setCheer(
+        mitunya
+          ? { line: nextPraise(), cast: castFor(matched ?? null, session.run, timerOn) }
+          : null,
+      );
+    }
     setMatch({
       ...match,
       picked: {},
@@ -371,6 +397,34 @@ export function PracticeView({
             <input type="checkbox" checked={timerOn} onChange={(event) => setTimerOn(event.target.checked)} />
             Таймер
           </label>
+          {mistakeItems.length > 0 ? (
+            confirmClear ? (
+              <span className="flex flex-wrap items-center gap-2 text-sm">
+                Прибрати всі {mistakeItems.length} з черги?
+                <button
+                  type="button"
+                  className="study-ghost"
+                  onClick={() => {
+                    onClearMistakes();
+                    setConfirmClear(false);
+                    if (review) {
+                      setQuiz(null);
+                      setMatch(null);
+                    }
+                  }}
+                >
+                  Так, очистити
+                </button>
+                <button type="button" className="study-ghost" onClick={() => setConfirmClear(false)}>
+                  Ні
+                </button>
+              </span>
+            ) : (
+              <button type="button" className="study-ghost" onClick={() => setConfirmClear(true)}>
+                Очистити помилки
+              </button>
+            )
+          ) : null}
         </div>
 
         <div className="flex flex-wrap items-center gap-3">
@@ -390,7 +444,9 @@ export function PracticeView({
         </p>
       ) : null}
 
-      {activeSource.length === 0 ? (
+      {review && mistakeItems.length === 0 ? (
+        <p className="study-card mt-4 text-sm">Помилок поки нема — можна спокійно йти далі.</p>
+      ) : activeSource.length === 0 ? (
         <p className="study-card mt-4 text-sm">У цьому наборі поки порожньо.</p>
       ) : null}
 
@@ -431,6 +487,8 @@ export function PracticeView({
           {quiz.status !== "idle" ? (
             <div className="mt-4 rounded-2xl bg-[var(--study-wash)] p-4">
               <p className="font-semibold">{quiz.status === "ok" ? "Так, саме так." : "Майже. Запам’ятай ось це."}</p>
+              {cheer?.line ? <p className="study-toast mt-2">{cheer.line}</p> : null}
+              <CastNote cast={cheer?.cast ?? null} />
               <p className="de mt-2 text-lg">{current.kind === "verb" ? `${current.col1} ${current.col2}` : current.phrase}</p>
               <p className="mt-1">{current.col3}</p>
               {current.example && current.kind === "verb" ? (
@@ -481,7 +539,12 @@ export function PracticeView({
             <div className="study-card mb-3">
               <h2 className="font-serif text-3xl">Усі пари зійшлися</h2>
               <p className="study-muted mt-2 text-sm">Похибок у цьому раунді: {match.wrong}.</p>
+              {cheer?.line ? <p className="study-toast mt-2">{cheer.line}</p> : null}
+              <CastNote cast={cheer?.cast ?? null} />
             </div>
+          ) : null}
+          {!match.finished && cheer?.line && match.shaking ? (
+            <p className="study-toast mb-3">{cheer.line}</p>
           ) : null}
           <div className={`grid gap-3 md:grid-cols-3 ${match.shaking ? "study-shake" : ""}`}>
             {match.columns.map((column, index) => (
