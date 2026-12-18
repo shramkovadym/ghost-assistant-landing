@@ -1,0 +1,2630 @@
+[
+  {
+    "id": "abhängen-von-dat",
+    "verb": "abhängen",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "залежати від",
+    "example": "Es hängt von dem Wetter ab.",
+    "exampleUk": "Це залежить від погоди."
+  },
+  {
+    "id": "abmelden-bei-dat",
+    "verb": "abmelden",
+    "prep": "bei",
+    "kase": "Dat",
+    "uk": "відписатися / знятися з обліку в",
+    "example": "Sie meldet sich bei dem Amt ab.",
+    "exampleUk": "Вона знімається з обліку в установі."
+  },
+  {
+    "id": "abmelden-von-dat",
+    "verb": "abmelden",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "відписатися від",
+    "example": "Ich melde mich von dem Kurs ab.",
+    "exampleUk": "Я відписуюся від курсу."
+  },
+  {
+    "id": "abrechnen-mit-dat",
+    "verb": "abrechnen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "розраховуватися з",
+    "example": "Ole rechnet mit der Firma ab.",
+    "exampleUk": "Оле розраховується з фірмою."
+  },
+  {
+    "id": "abschließen-mit-dat",
+    "verb": "abschließen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "укладати (договір) з",
+    "example": "Sie schließt den Vertrag mit der Bank ab.",
+    "exampleUk": "Ми укладаємо договір із покупцем."
+  },
+  {
+    "id": "abstimmen-über-akk",
+    "verb": "abstimmen",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "голосувати щодо",
+    "example": "Die Mitarbeiter stimmen über den Plan ab.",
+    "exampleUk": "Працівники голосують щодо плану."
+  },
+  {
+    "id": "achten-auf-akk",
+    "verb": "achten",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "стежити за / зважати на",
+    "example": "Achte auf deine Gesundheit.",
+    "exampleUk": "Зважай на своє здоров’я."
+  },
+  {
+    "id": "sich-amüsieren-über-akk",
+    "verb": "sich amüsieren",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "тішитися з / сміятися з",
+    "example": "Max amüsiert sich über den Film.",
+    "exampleUk": "Макс тішиться з фільму."
+  },
+  {
+    "id": "anbieten-zu-dat",
+    "verb": "anbieten",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "пропонувати для",
+    "example": "Ich biete das Fahrrad zum Verkauf an.",
+    "exampleUk": "Я пропоную велосипед на продаж."
+  },
+  {
+    "id": "ändern-an-dat",
+    "verb": "ändern",
+    "prep": "an",
+    "kase": "Dat",
+    "uk": "змінювати щось у",
+    "example": "Das ändert nichts an der Lage.",
+    "exampleUk": "Це нічого не змінює в ситуації."
+  },
+  {
+    "id": "anfangen-mit-dat",
+    "verb": "anfangen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "починати з",
+    "example": "Ich fange mit der Arbeit an.",
+    "exampleUk": "Я починаю з роботи."
+  },
+  {
+    "id": "sich-ängstigen-um-akk",
+    "verb": "sich ängstigen",
+    "prep": "um",
+    "kase": "Akk",
+    "uk": "тривожитися за",
+    "example": "Ich ängstige mich um meinen Sohn.",
+    "exampleUk": "Я тривожуся за сина."
+  },
+  {
+    "id": "ankommen-auf-akk",
+    "verb": "ankommen",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "залежати від / вирішувати",
+    "example": "Es kommt auf jede Stimme an.",
+    "exampleUk": "Тепер усе залежить від тебе."
+  },
+  {
+    "id": "sich-anmelden-bei-dat",
+    "verb": "sich anmelden",
+    "prep": "bei",
+    "kase": "Dat",
+    "uk": "реєструватися в",
+    "example": "Er meldet sich bei der Schule an.",
+    "exampleUk": "Він реєструється в школі."
+  },
+  {
+    "id": "sich-anmelden-für-akk",
+    "verb": "sich anmelden",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "записуватися на",
+    "example": "Hast du dich für den Kurs angemeldet?",
+    "exampleUk": "Ти записалася на курс?"
+  },
+  {
+    "id": "anrufen-bei-dat",
+    "verb": "anrufen",
+    "prep": "bei",
+    "kase": "Dat",
+    "uk": "телефонувати до",
+    "example": "Du musst bei dem Reisebüro anrufen.",
+    "exampleUk": "Тобі треба зателефонувати до турагентства."
+  },
+  {
+    "id": "ansehen-als-akk",
+    "verb": "ansehen",
+    "prep": "als",
+    "kase": "Akk",
+    "uk": "вважати (кимсь / чимсь)",
+    "example": "Er sieht mich als einen Freund an.",
+    "exampleUk": "Він вважає мене другом."
+  },
+  {
+    "id": "anstellen-als-akk",
+    "verb": "anstellen",
+    "prep": "als",
+    "kase": "Akk",
+    "uk": "наймати як",
+    "example": "Wir stellen sie als Fahrerin an.",
+    "exampleUk": "Ми наймаємо її водійкою."
+  },
+  {
+    "id": "antworten-auf-akk",
+    "verb": "antworten",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "відповідати на",
+    "example": "Antworte bitte auf meine Frage.",
+    "exampleUk": "Відповідай, будь ласка, на моє запитання."
+  },
+  {
+    "id": "appellieren-an-akk",
+    "verb": "appellieren",
+    "prep": "an",
+    "kase": "Akk",
+    "uk": "закликати / апелювати до",
+    "example": "Ich appelliere an Ihr Mitgefühl.",
+    "exampleUk": "Я апелюю до вашого співчуття."
+  },
+  {
+    "id": "arbeiten-bei-dat",
+    "verb": "arbeiten",
+    "prep": "bei",
+    "kase": "Dat",
+    "uk": "працювати в (фірмі)",
+    "example": "Tina arbeitet bei einer Bäckerei.",
+    "exampleUk": "Тіна працює в пекарні."
+  },
+  {
+    "id": "arbeiten-an-dat",
+    "verb": "arbeiten",
+    "prep": "an",
+    "kase": "Dat",
+    "uk": "працювати над",
+    "example": "Der Tischler arbeitet an einem Tisch.",
+    "exampleUk": "Столяр працює над столом."
+  },
+  {
+    "id": "sich-ärgern-über-akk",
+    "verb": "sich ärgern",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "сердитися через",
+    "example": "Über wen ärgerst du dich?",
+    "exampleUk": "На кого ти сердишся?"
+  },
+  {
+    "id": "auffordern-zu-dat",
+    "verb": "auffordern",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "запрошувати / закликати до",
+    "example": "Jim fordert Anna zum Tanz auf.",
+    "exampleUk": "Джим запрошує Анну до танцю."
+  },
+  {
+    "id": "aufhören-mit-dat",
+    "verb": "aufhören",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "припиняти",
+    "example": "Hört mit dem Streit auf.",
+    "exampleUk": "Припиніть сваритися."
+  },
+  {
+    "id": "aufklären-über-akk",
+    "verb": "aufklären",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "роз’яснювати про",
+    "example": "Die Polizei klärt die Leute über den Fall auf.",
+    "exampleUk": "Поліція роз’яснює людям справу."
+  },
+  {
+    "id": "aufpassen-auf-akk",
+    "verb": "aufpassen",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "наглядати за",
+    "example": "Marko passt auf seinen Bruder auf.",
+    "exampleUk": "Марко наглядає за братом."
+  },
+  {
+    "id": "sich-aufregen-über-akk",
+    "verb": "sich aufregen",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "хвилюватися / дратуватися через",
+    "example": "Iris regt sich über den Chef auf.",
+    "exampleUk": "Ірис дратується через начальника."
+  },
+  {
+    "id": "aufwachen-aus-dat",
+    "verb": "aufwachen",
+    "prep": "aus",
+    "kase": "Dat",
+    "uk": "прокидатися з / отямитися від",
+    "example": "Mira wacht aus ihren Träumen auf.",
+    "exampleUk": "Міра прокидається від своїх мрій."
+  },
+  {
+    "id": "ausfüllen-mit-dat",
+    "verb": "ausfüllen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "заповнювати чимсь",
+    "example": "Meine Tage sind mit Arbeit ausgefüllt.",
+    "exampleUk": "Мої дні заповнені роботою."
+  },
+  {
+    "id": "ausgeben-für-akk",
+    "verb": "ausgeben",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "витрачати на",
+    "example": "Viele geben Geld für Kleidung aus.",
+    "exampleUk": "Багато хто витрачає гроші на одяг."
+  },
+  {
+    "id": "ausgehen-von-dat",
+    "verb": "ausgehen",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "виходити з (припущення)",
+    "example": "Wir gehen von dem besten Fall aus.",
+    "exampleUk": "Ми виходимо з найкращого варіанту."
+  },
+  {
+    "id": "sich-auskennen-mit-dat",
+    "verb": "sich auskennen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "розумітися на",
+    "example": "Beate kennt sich mit Wein aus.",
+    "exampleUk": "Беате розуміється на вині."
+  },
+  {
+    "id": "sich-ausruhen-auf-dat",
+    "verb": "sich ausruhen",
+    "prep": "auf",
+    "kase": "Dat",
+    "uk": "спочивати на (успіху)",
+    "example": "Er ruht sich auf seinem Erfolg aus.",
+    "exampleUk": "Він спочиває на своєму успіху."
+  },
+  {
+    "id": "sich-ausruhen-von-dat",
+    "verb": "sich ausruhen",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "відпочивати від",
+    "example": "Ich muss mich von der Reise ausruhen.",
+    "exampleUk": "Мені треба відпочити від поїздки."
+  },
+  {
+    "id": "ausschließen-aus-dat",
+    "verb": "ausschließen",
+    "prep": "aus",
+    "kase": "Dat",
+    "uk": "виключати з",
+    "example": "Man schließt ihn aus der Gruppe aus.",
+    "exampleUk": "Його виключають із групи."
+  },
+  {
+    "id": "aussehen-nach-dat",
+    "verb": "aussehen",
+    "prep": "nach",
+    "kase": "Dat",
+    "uk": "бути схожим на (погоду, ситуацію)",
+    "example": "Es sieht nach Regen aus.",
+    "exampleUk": "Схоже, буде дощ."
+  },
+  {
+    "id": "sich-aussprechen-für-akk",
+    "verb": "sich aussprechen",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "висловлюватися за",
+    "example": "Sie spricht sich für die Reform aus.",
+    "exampleUk": "Вона висловлюється за реформу."
+  },
+  {
+    "id": "sich-bedanken-für-akk",
+    "verb": "sich bedanken",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "дякувати за",
+    "example": "Ich bedanke mich für Ihre Hilfe.",
+    "exampleUk": "Дякую вам за допомогу."
+  },
+  {
+    "id": "sich-bedanken-bei-dat",
+    "verb": "sich bedanken",
+    "prep": "bei",
+    "kase": "Dat",
+    "uk": "дякувати комусь",
+    "example": "Bedank dich bei dem Mann.",
+    "exampleUk": "Подякуй цьому чоловікові."
+  },
+  {
+    "id": "bedecken-mit-dat",
+    "verb": "bedecken",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "покривати чимсь",
+    "example": "Der Boden ist mit Schnee bedeckt.",
+    "exampleUk": "Земля вкрита снігом."
+  },
+  {
+    "id": "sich-beeilen-mit-dat",
+    "verb": "sich beeilen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "поспішати з",
+    "example": "Beeil dich mit der Arbeit.",
+    "exampleUk": "Поспішай із роботою."
+  },
+  {
+    "id": "befördern-zu-dat",
+    "verb": "befördern",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "підвищувати до (посади)",
+    "example": "Man befördert ihn zum Leiter.",
+    "exampleUk": "Його підвищують до керівника."
+  },
+  {
+    "id": "befreien-aus-dat",
+    "verb": "befreien",
+    "prep": "aus",
+    "kase": "Dat",
+    "uk": "визволяти з",
+    "example": "Sie befreien das Tier aus dem Käfig.",
+    "exampleUk": "Вони визволяють тварину з клітки."
+  },
+  {
+    "id": "sich-befreien-von-dat",
+    "verb": "sich befreien",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "звільнятися від",
+    "example": "Er befreit sich von der Angst.",
+    "exampleUk": "Він звільняється від страху."
+  },
+  {
+    "id": "sich-begeistern-für-akk",
+    "verb": "sich begeistern",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "захоплюватися",
+    "example": "Ich begeistere mich für diesen Autor.",
+    "exampleUk": "Я захоплююся цим автором."
+  },
+  {
+    "id": "beginnen-als-nom",
+    "verb": "beginnen",
+    "prep": "als",
+    "kase": "Nom",
+    "uk": "починати як (кимсь)",
+    "example": "Er beginnt als Lehrling.",
+    "exampleUk": "Він починає як учень."
+  },
+  {
+    "id": "beginnen-mit-dat",
+    "verb": "beginnen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "починати з",
+    "example": "Wann beginnst du mit dem Studium?",
+    "exampleUk": "Коли ти починаєш навчання?"
+  },
+  {
+    "id": "beglückwünschen-zu-dat",
+    "verb": "beglückwünschen",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "вітати з",
+    "example": "Ich beglückwünsche Sie zu dem Erfolg.",
+    "exampleUk": "Вітаю вас з успіхом."
+  },
+  {
+    "id": "begründen-mit-dat",
+    "verb": "begründen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "обґрунтовувати чимсь",
+    "example": "Sie begründet die Pause mit ihrer Krankheit.",
+    "exampleUk": "Вона пояснює паузу хворобою."
+  },
+  {
+    "id": "sich-bekennen-zu-dat",
+    "verb": "sich bekennen",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "відкрито визнавати",
+    "example": "Er bekennt sich zu seinem Fehler.",
+    "exampleUk": "Він відкрито визнає свою помилку."
+  },
+  {
+    "id": "sich-beklagen-bei-dat",
+    "verb": "sich beklagen",
+    "prep": "bei",
+    "kase": "Dat",
+    "uk": "скаржитися комусь",
+    "example": "Er beklagt sich bei dem Lehrer.",
+    "exampleUk": "Він скаржиться вчителеві."
+  },
+  {
+    "id": "sich-beklagen-über-akk",
+    "verb": "sich beklagen",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "скаржитися на",
+    "example": "Eva beklagt sich über den Lärm.",
+    "exampleUk": "Єва скаржиться на шум."
+  },
+  {
+    "id": "sich-bemühen-um-akk",
+    "verb": "sich bemühen",
+    "prep": "um",
+    "kase": "Akk",
+    "uk": "клопотатися / домагатися",
+    "example": "Er bemüht sich um ein Stipendium.",
+    "exampleUk": "Він клопочеться про стипендію."
+  },
+  {
+    "id": "benutzen-zu-dat",
+    "verb": "benutzen",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "використовувати для",
+    "example": "Benutze das Tuch zum Abtrocknen.",
+    "exampleUk": "Візьми рушник, щоб витертися."
+  },
+  {
+    "id": "sich-beraten-mit-dat",
+    "verb": "sich beraten",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "радитися з",
+    "example": "Sie beraten sich mit einem Experten.",
+    "exampleUk": "Вони радяться з експертом."
+  },
+  {
+    "id": "berichten-über-akk",
+    "verb": "berichten",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "повідомляти про",
+    "example": "Die Zeitung berichtet über den Sturm.",
+    "exampleUk": "Газета повідомляє про бурю."
+  },
+  {
+    "id": "berichten-von-dat",
+    "verb": "berichten",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "розповідати про",
+    "example": "Warum berichtest du nicht von der Reise?",
+    "exampleUk": "Чому ти не розповідаєш про поїздку?"
+  },
+  {
+    "id": "sich-beschäftigen-mit-dat",
+    "verb": "sich beschäftigen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "займатися чимсь",
+    "example": "Ich beschäftige mich mit dem Text.",
+    "exampleUk": "Я займаюся текстом."
+  },
+  {
+    "id": "sich-beschränken-auf-akk",
+    "verb": "sich beschränken",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "обмежуватися",
+    "example": "Er beschränkt sich auf ein Glas Wasser.",
+    "exampleUk": "Він обмежується склянкою води."
+  },
+  {
+    "id": "sich-beschweren-bei-dat",
+    "verb": "sich beschweren",
+    "prep": "bei",
+    "kase": "Dat",
+    "uk": "скаржитися комусь",
+    "example": "Beschwer dich bei den Nachbarn.",
+    "exampleUk": "Поскаржся сусідам."
+  },
+  {
+    "id": "sich-beschweren-über-akk",
+    "verb": "sich beschweren",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "скаржитися на",
+    "example": "Du beschwerst dich über den Lärm.",
+    "exampleUk": "Ти скаржишся на шум."
+  },
+  {
+    "id": "bestehen-auf-dat",
+    "verb": "bestehen",
+    "prep": "auf",
+    "kase": "Dat",
+    "uk": "наполягати на",
+    "example": "Ich bestehe auf einem klaren Vertrag.",
+    "exampleUk": "Я наполягаю на чіткому договорі."
+  },
+  {
+    "id": "bestehen-aus-dat",
+    "verb": "bestehen",
+    "prep": "aus",
+    "kase": "Dat",
+    "uk": "складатися з",
+    "example": "Das Frühstück besteht aus Brot und Tee.",
+    "exampleUk": "Сніданок складається з хліба й чаю."
+  },
+  {
+    "id": "bestehen-in-dat",
+    "verb": "bestehen",
+    "prep": "in",
+    "kase": "Dat",
+    "uk": "полягати в",
+    "example": "Meine Aufgabe besteht in der Kontrolle.",
+    "exampleUk": "Моє завдання полягає в перевірці."
+  },
+  {
+    "id": "bestellen-bei-dat",
+    "verb": "bestellen",
+    "prep": "bei",
+    "kase": "Dat",
+    "uk": "замовляти в",
+    "example": "Er bestellt das Sofa bei dem Laden.",
+    "exampleUk": "Він замовляє диван у магазині."
+  },
+  {
+    "id": "bestimmen-über-akk",
+    "verb": "bestimmen",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "розпоряджатися / вирішувати щодо",
+    "example": "Sie bestimmt über ihren Tag.",
+    "exampleUk": "Вона сама вирішує, як мине її день."
+  },
+  {
+    "id": "bestrafen-für-akk",
+    "verb": "bestrafen",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "карати за",
+    "example": "Man bestraft ihn für den Diebstahl.",
+    "exampleUk": "Його карають за крадіжку."
+  },
+  {
+    "id": "sich-beteiligen-an-dat",
+    "verb": "sich beteiligen",
+    "prep": "an",
+    "kase": "Dat",
+    "uk": "брати участь у",
+    "example": "Die Studenten beteiligen sich an der Diskussion.",
+    "exampleUk": "Студенти беруть участь в обговоренні."
+  },
+  {
+    "id": "beten-für-akk",
+    "verb": "beten",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "молитися за",
+    "example": "Wir beten für dich.",
+    "exampleUk": "Ми молимося за тебе."
+  },
+  {
+    "id": "beten-zu-dat",
+    "verb": "beten",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "молитися до",
+    "example": "Viele beten zu Gott.",
+    "exampleUk": "Багато хто молиться Богові."
+  },
+  {
+    "id": "betrachten-als-akk",
+    "verb": "betrachten",
+    "prep": "als",
+    "kase": "Akk",
+    "uk": "вважати / розглядати як",
+    "example": "Ich betrachte das als einen Fehler.",
+    "exampleUk": "Я вважаю це помилкою."
+  },
+  {
+    "id": "betrügen-mit-dat",
+    "verb": "betrügen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "зраджувати з",
+    "example": "Er betrügt seine Frau mit einer Kollegin.",
+    "exampleUk": "Він зраджує дружину з колегою."
+  },
+  {
+    "id": "sich-bewerben-bei-dat",
+    "verb": "sich bewerben",
+    "prep": "bei",
+    "kase": "Dat",
+    "uk": "подавати заяву до",
+    "example": "Ines bewirbt sich bei einem Büro.",
+    "exampleUk": "Інес подає заяву до бюро."
+  },
+  {
+    "id": "sich-bewerben-um-akk",
+    "verb": "sich bewerben",
+    "prep": "um",
+    "kase": "Akk",
+    "uk": "претендувати на",
+    "example": "Sie bewirbt sich um eine Stelle.",
+    "exampleUk": "Вона претендує на посаду."
+  },
+  {
+    "id": "bezeichnen-als-akk",
+    "verb": "bezeichnen",
+    "prep": "als",
+    "kase": "Akk",
+    "uk": "називати / характеризувати як",
+    "example": "Der Chef bezeichnet ihn als den besten Mann.",
+    "exampleUk": "Шеф називає його найкращим."
+  },
+  {
+    "id": "sich-beziehen-auf-akk",
+    "verb": "sich beziehen",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "посилатися на",
+    "example": "Ich beziehe mich auf Ihren Brief.",
+    "exampleUk": "Я посилаюся на ваш лист."
+  },
+  {
+    "id": "bitten-um-akk",
+    "verb": "bitten",
+    "prep": "um",
+    "kase": "Akk",
+    "uk": "просити про",
+    "example": "Ich bitte dich um einen Rat.",
+    "exampleUk": "Можна попросити тебе про допомогу?"
+  },
+  {
+    "id": "bleiben-bei-dat",
+    "verb": "bleiben",
+    "prep": "bei",
+    "kase": "Dat",
+    "uk": "лишатися при",
+    "example": "Ich bleibe bei meiner Meinung.",
+    "exampleUk": "Я лишаюся при своїй думці."
+  },
+  {
+    "id": "brauchen-für-akk",
+    "verb": "brauchen",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "потребувати для",
+    "example": "Ich brauche dich für den Umzug.",
+    "exampleUk": "Ти мені потрібен для переїзду."
+  },
+  {
+    "id": "es-bringen-auf-akk",
+    "verb": "es bringen",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "сягати / налічувати",
+    "example": "Die Gruppe bringt es auf zwölf Leute.",
+    "exampleUk": "Разом нас налічується дев’ятеро."
+  },
+  {
+    "id": "bringen-um-akk",
+    "verb": "bringen",
+    "prep": "um",
+    "kase": "Akk",
+    "uk": "позбавляти",
+    "example": "Die Sorgen bringen ihn um den Schlaf.",
+    "exampleUk": "Шум позбавляє батьків сну."
+  },
+  {
+    "id": "danken-für-akk",
+    "verb": "danken",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "дякувати за",
+    "example": "Ich danke dir für den Tipp.",
+    "exampleUk": "Дякую тобі за пораду."
+  },
+  {
+    "id": "denken-an-akk",
+    "verb": "denken",
+    "prep": "an",
+    "kase": "Akk",
+    "uk": "думати про / пам’ятати",
+    "example": "Denk bitte an die Fahrkarten.",
+    "exampleUk": "Ти пам’ятаєш про день народження?"
+  },
+  {
+    "id": "dienen-zu-dat",
+    "verb": "dienen",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "слугувати для",
+    "example": "Das Gerät dient zum Schutz.",
+    "exampleUk": "Прилад слугує для захисту."
+  },
+  {
+    "id": "diskutieren-über-akk",
+    "verb": "diskutieren",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "обговорювати",
+    "example": "Sie diskutieren über eine Reform.",
+    "exampleUk": "Вони обговорюють реформу."
+  },
+  {
+    "id": "sich-drehen-um-akk",
+    "verb": "sich drehen",
+    "prep": "um",
+    "kase": "Akk",
+    "uk": "крутитися навколо",
+    "example": "Immer dreht sich alles um dich.",
+    "exampleUk": "Усе завжди крутиться навколо тебе."
+  },
+  {
+    "id": "sich-eignen-als-nom",
+    "verb": "sich eignen",
+    "prep": "als",
+    "kase": "Nom",
+    "uk": "годитися як",
+    "example": "Soja eignet sich als Ersatz.",
+    "exampleUk": "Соя годиться як заміна."
+  },
+  {
+    "id": "sich-eignen-für-akk",
+    "verb": "sich eignen",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "годитися для",
+    "example": "Er eignet sich nicht für diesen Job.",
+    "exampleUk": "Він не годиться для цієї роботи."
+  },
+  {
+    "id": "sich-einigen-auf-akk",
+    "verb": "sich einigen",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "дійти згоди щодо",
+    "example": "Sie einigen sich auf einen Kompromiss.",
+    "exampleUk": "Вони доходять згоди щодо компромісу."
+  },
+  {
+    "id": "sich-einigen-mit-dat",
+    "verb": "sich einigen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "домовитися з",
+    "example": "Du musst dich mit der Kollegin einigen.",
+    "exampleUk": "Тобі треба домовитися з колегою."
+  },
+  {
+    "id": "einladen-zu-dat",
+    "verb": "einladen",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "запрошувати на",
+    "example": "Kann ich dich zum Essen einladen?",
+    "exampleUk": "Можу запросити тебе на обід?"
+  },
+  {
+    "id": "sich-einlassen-auf-akk",
+    "verb": "sich einlassen",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "погоджуватися на / вплутуватися",
+    "example": "Auf so einen Handel lasse ich mich nicht ein.",
+    "exampleUk": "На таку угоду я не погоджуюся."
+  },
+  {
+    "id": "sich-einsetzen-für-akk",
+    "verb": "sich einsetzen",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "обстоювати / виступати за",
+    "example": "Jürgen setzt sich für den Schutz der Natur ein.",
+    "exampleUk": "Юрген обстоює захист природи."
+  },
+  {
+    "id": "einzahlen-auf-akk",
+    "verb": "einzahlen",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "класти гроші на (рахунок)",
+    "example": "Julia zahlt Geld auf ihr Konto ein.",
+    "exampleUk": "Юлія кладе гроші на свій рахунок."
+  },
+  {
+    "id": "sich-ekeln-vor-dat",
+    "verb": "sich ekeln",
+    "prep": "vor",
+    "kase": "Dat",
+    "uk": "відчувати огиду до",
+    "example": "Ekelst du dich vor der Spinne?",
+    "exampleUk": "Тобі огидна ця павучиха?"
+  },
+  {
+    "id": "sich-entscheiden-für-akk",
+    "verb": "sich entscheiden",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "обирати",
+    "example": "Er entscheidet sich für den neuen Job.",
+    "exampleUk": "Він обирає нову роботу."
+  },
+  {
+    "id": "sich-entschließen-zu-dat",
+    "verb": "sich entschließen",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "зважитися на",
+    "example": "Sie entschließt sich zur Kündigung.",
+    "exampleUk": "Вона зважується на звільнення."
+  },
+  {
+    "id": "sich-entschuldigen-bei-dat",
+    "verb": "sich entschuldigen",
+    "prep": "bei",
+    "kase": "Dat",
+    "uk": "вибачатися перед",
+    "example": "Entschuldige dich bei mir.",
+    "exampleUk": "Вибачся переді мною."
+  },
+  {
+    "id": "sich-entschuldigen-für-akk",
+    "verb": "sich entschuldigen",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "вибачатися за",
+    "example": "Ich entschuldige mich für den Fehler.",
+    "exampleUk": "Вибачаюся за помилку."
+  },
+  {
+    "id": "entstehen-aus-dat",
+    "verb": "entstehen",
+    "prep": "aus",
+    "kase": "Dat",
+    "uk": "виникати з",
+    "example": "Aus dem Funken entsteht ein Feuer.",
+    "exampleUk": "З іскри виникає вогонь."
+  },
+  {
+    "id": "sich-entwickeln-zu-dat",
+    "verb": "sich entwickeln",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "розвиватися в / ставати",
+    "example": "Das Entlein entwickelt sich zu einem Schwan.",
+    "exampleUk": "Каченя стає лебедем."
+  },
+  {
+    "id": "erfahren-von-dat",
+    "verb": "erfahren",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "дізнаватися про",
+    "example": "Ich habe von dem Unfall erfahren.",
+    "exampleUk": "Я дізнався про аварію."
+  },
+  {
+    "id": "sich-erholen-von-dat",
+    "verb": "sich erholen",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "оклигати / відпочивати від",
+    "example": "Jetzt erhole ich mich von dem Stress.",
+    "exampleUk": "Зараз я відходжу від стресу."
+  },
+  {
+    "id": "sich-erinnern-an-akk",
+    "verb": "sich erinnern",
+    "prep": "an",
+    "kase": "Akk",
+    "uk": "пам’ятати / згадувати",
+    "example": "Erinnerst du dich an den Urlaub?",
+    "exampleUk": "Ти пам’ятаєш відпустку?"
+  },
+  {
+    "id": "erkennen-an-dat",
+    "verb": "erkennen",
+    "prep": "an",
+    "kase": "Dat",
+    "uk": "впізнавати за",
+    "example": "Man erkennt ihn an der Stimme.",
+    "exampleUk": "Його впізнають за голосом."
+  },
+  {
+    "id": "sich-erkundigen-bei-dat",
+    "verb": "sich erkundigen",
+    "prep": "bei",
+    "kase": "Dat",
+    "uk": "довідуватися в",
+    "example": "Andi erkundigt sich bei mir nach dir.",
+    "exampleUk": "Анді розпитує в мене про тебе."
+  },
+  {
+    "id": "sich-erkundigen-nach-dat",
+    "verb": "sich erkundigen",
+    "prep": "nach",
+    "kase": "Dat",
+    "uk": "питати про",
+    "example": "Der Gast erkundigt sich nach dem Weg.",
+    "exampleUk": "Гість питає дорогу."
+  },
+  {
+    "id": "sich-ernähren-von-dat",
+    "verb": "sich ernähren",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "харчуватися чимсь",
+    "example": "Er ernährt sich von Gemüse.",
+    "exampleUk": "Він харчується овочами."
+  },
+  {
+    "id": "ernennen-zu-dat",
+    "verb": "ernennen",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "призначати (кимсь)",
+    "example": "Man ernennt sie zur Ministerin.",
+    "exampleUk": "Її призначають міністеркою."
+  },
+  {
+    "id": "erschrecken-über-akk",
+    "verb": "erschrecken",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "жахатися / бути враженим",
+    "example": "Ich bin über das Foto erschrocken.",
+    "exampleUk": "Я жахнувся від фото."
+  },
+  {
+    "id": "erschrecken-vor-dat",
+    "verb": "erschrecken",
+    "prep": "vor",
+    "kase": "Dat",
+    "uk": "лякатися",
+    "example": "Bist du vor dem Hund erschrocken?",
+    "exampleUk": "Ти злякався собаки?"
+  },
+  {
+    "id": "erwarten-von-dat",
+    "verb": "erwarten",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "очікувати від",
+    "example": "Das hätte ich von dir nicht erwartet.",
+    "exampleUk": "Такого я від тебе не чекав."
+  },
+  {
+    "id": "erzählen-von-dat",
+    "verb": "erzählen",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "розповідати про",
+    "example": "Er erzählt von seiner Familie.",
+    "exampleUk": "Він розповідає про свою сім’ю."
+  },
+  {
+    "id": "erzählen-über-akk",
+    "verb": "erzählen",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "розповідати про",
+    "example": "Erzähl mir etwas über dich.",
+    "exampleUk": "Розкажи мені щось про себе."
+  },
+  {
+    "id": "fehlen-an-dat",
+    "verb": "fehlen",
+    "prep": "an",
+    "kase": "Dat",
+    "uk": "бракувати",
+    "example": "Dir fehlt es an Mut.",
+    "exampleUk": "Тобі бракує сміливості."
+  },
+  {
+    "id": "festhalten-an-dat",
+    "verb": "festhalten",
+    "prep": "an",
+    "kase": "Dat",
+    "uk": "триматися чогось",
+    "example": "Sie hält an ihrer Gewohnheit fest.",
+    "exampleUk": "Вона тримається своєї звички."
+  },
+  {
+    "id": "fliehen-vor-dat",
+    "verb": "fliehen",
+    "prep": "vor",
+    "kase": "Dat",
+    "uk": "тікати від",
+    "example": "Die Menschen fliehen vor dem Feuer.",
+    "exampleUk": "Люди тікають від вогню."
+  },
+  {
+    "id": "fragen-nach-dat",
+    "verb": "fragen",
+    "prep": "nach",
+    "kase": "Dat",
+    "uk": "питати про",
+    "example": "Wir fragen nach der Adresse.",
+    "exampleUk": "Ми питаємо адресу."
+  },
+  {
+    "id": "fragen-um-akk",
+    "verb": "fragen",
+    "prep": "um",
+    "kase": "Akk",
+    "uk": "просити (про пораду, дозвіл)",
+    "example": "Kann ich dich um Rat fragen?",
+    "exampleUk": "Можна спитати в тебе поради?"
+  },
+  {
+    "id": "sich-freuen-auf-akk",
+    "verb": "sich freuen",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "радіти наперед / чекати з радістю",
+    "example": "Ich freue mich auf den Sommer.",
+    "exampleUk": "Я з радістю чекаю на поїздку."
+  },
+  {
+    "id": "sich-freuen-über-akk",
+    "verb": "sich freuen",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "радіти (тому, що вже є)",
+    "example": "Ich freue mich über deinen Brief.",
+    "exampleUk": "Я радію твоєму листу."
+  },
+  {
+    "id": "führen-zu-dat",
+    "verb": "führen",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "призводити до",
+    "example": "Die Krise führt zu Verlusten.",
+    "exampleUk": "Криза призводить до втрат."
+  },
+  {
+    "id": "sich-fürchten-vor-dat",
+    "verb": "sich fürchten",
+    "prep": "vor",
+    "kase": "Dat",
+    "uk": "боятися",
+    "example": "David fürchtet sich vor der Prüfung.",
+    "exampleUk": "Давід боїться іспиту."
+  },
+  {
+    "id": "gehen-um-akk",
+    "verb": "gehen",
+    "prep": "um",
+    "kase": "Akk",
+    "uk": "йтися про",
+    "example": "In dem Gespräch geht es um Geld.",
+    "exampleUk": "Тут ідеться про принцип."
+  },
+  {
+    "id": "gehören-zu-dat",
+    "verb": "gehören",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "належати до",
+    "example": "Österreich gehört zur Union.",
+    "exampleUk": "Австрія належить до союзу."
+  },
+  {
+    "id": "gelten-als-nom",
+    "verb": "gelten",
+    "prep": "als",
+    "kase": "Nom",
+    "uk": "вважатися",
+    "example": "Die Stadt gilt als ruhig.",
+    "exampleUk": "Місто вважається спокійним."
+  },
+  {
+    "id": "gelten-für-akk",
+    "verb": "gelten",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "діяти для / стосуватися",
+    "example": "Der Ausweis gilt nur für die Innenstadt.",
+    "exampleUk": "Перепустка діє лише для центру."
+  },
+  {
+    "id": "geraten-in-akk",
+    "verb": "geraten",
+    "prep": "in",
+    "kase": "Akk",
+    "uk": "потрапляти в",
+    "example": "Karin gerät in Schwierigkeiten.",
+    "exampleUk": "Карін потрапляє в скрутне становище."
+  },
+  {
+    "id": "sich-gewöhnen-an-akk",
+    "verb": "sich gewöhnen",
+    "prep": "an",
+    "kase": "Akk",
+    "uk": "звикати до",
+    "example": "Du musst dich an die Stadt gewöhnen.",
+    "exampleUk": "Тобі треба звикнути до міста."
+  },
+  {
+    "id": "glauben-an-akk",
+    "verb": "glauben",
+    "prep": "an",
+    "kase": "Akk",
+    "uk": "вірити в",
+    "example": "Wer glaubt noch an Wunder?",
+    "exampleUk": "Хто ще вірить у дива?"
+  },
+  {
+    "id": "gratulieren-zu-dat",
+    "verb": "gratulieren",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "вітати з",
+    "example": "Ich gratuliere dir zu dem Examen.",
+    "exampleUk": "Вітаю тебе з іспитом."
+  },
+  {
+    "id": "grüßen-von-dat",
+    "verb": "grüßen",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "передавати вітання від",
+    "example": "Ich soll dich von der Nachbarin grüßen.",
+    "exampleUk": "Сусідка просила передати тобі вітання."
+  },
+  {
+    "id": "sich-halten-für-akk",
+    "verb": "sich halten",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "вважати себе",
+    "example": "Paul hält sich für den Besten.",
+    "exampleUk": "Пауль вважає себе найкращим."
+  },
+  {
+    "id": "halten-von-dat",
+    "verb": "halten",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "думати про / мати думку",
+    "example": "Was hältst du von dem Vorschlag?",
+    "exampleUk": "Що ти думаєш про пропозицію?"
+  },
+  {
+    "id": "handeln-mit-dat",
+    "verb": "handeln",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "торгувати чимсь",
+    "example": "Die Firma handelt mit Tee.",
+    "exampleUk": "Фірма торгує чаєм."
+  },
+  {
+    "id": "handeln-von-dat",
+    "verb": "handeln",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "бути про (сюжет)",
+    "example": "Das Buch handelt von einem Zoo.",
+    "exampleUk": "Книжка про зоопарк."
+  },
+  {
+    "id": "sich-handeln-um-akk",
+    "verb": "sich handeln",
+    "prep": "um",
+    "kase": "Akk",
+    "uk": "йтися про",
+    "example": "Es handelt sich um ein altes Bild.",
+    "exampleUk": "Ідеться про стару картину."
+  },
+  {
+    "id": "hängen-an-dat",
+    "verb": "hängen",
+    "prep": "an",
+    "kase": "Dat",
+    "uk": "бути прив’язаним до",
+    "example": "Pia hängt an ihrer Katze.",
+    "exampleUk": "Піа дуже прив’язана до кішки."
+  },
+  {
+    "id": "helfen-bei-dat",
+    "verb": "helfen",
+    "prep": "bei",
+    "kase": "Dat",
+    "uk": "допомагати з",
+    "example": "Ich helfe dir bei den Hausaufgaben.",
+    "exampleUk": "Допоможеш нам із роботою?"
+  },
+  {
+    "id": "herrschen-über-akk",
+    "verb": "herrschen",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "панувати над",
+    "example": "Der König herrscht über das Land.",
+    "exampleUk": "Король панує над країною."
+  },
+  {
+    "id": "hindern-an-dat",
+    "verb": "hindern",
+    "prep": "an",
+    "kase": "Dat",
+    "uk": "перешкоджати",
+    "example": "Man hindert ihn an der Flucht.",
+    "exampleUk": "Йому перешкоджають утекти."
+  },
+  {
+    "id": "hinweisen-auf-akk",
+    "verb": "hinweisen",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "вказувати на / звертати увагу",
+    "example": "Darf ich Sie auf einen Fehler hinweisen?",
+    "exampleUk": "Можна звернути вашу увагу на помилку?"
+  },
+  {
+    "id": "hoffen-auf-akk",
+    "verb": "hoffen",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "сподіватися на",
+    "example": "Die Studenten hoffen auf bessere Zeiten.",
+    "exampleUk": "Студенти сподіваються на кращі часи."
+  },
+  {
+    "id": "hören-auf-akk",
+    "verb": "hören",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "слухатися",
+    "example": "Kinder hören selten auf die Eltern.",
+    "exampleUk": "Діти рідко слухаються батьків."
+  },
+  {
+    "id": "sich-informieren-bei-dat",
+    "verb": "sich informieren",
+    "prep": "bei",
+    "kase": "Dat",
+    "uk": "довідуватися в",
+    "example": "Der Vater informiert sich bei der Schule.",
+    "exampleUk": "Батько довідується в школі."
+  },
+  {
+    "id": "sich-informieren-über-akk",
+    "verb": "sich informieren",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "довідуватися про",
+    "example": "Wir informieren uns über den Unfall.",
+    "exampleUk": "Ми дізнаємося про аварію."
+  },
+  {
+    "id": "sich-interessieren-für-akk",
+    "verb": "sich interessieren",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "цікавитися",
+    "example": "Mein Sohn interessiert sich für dein Auto.",
+    "exampleUk": "Мій син цікавиться твоїм авто."
+  },
+  {
+    "id": "sich-irren-in-dat",
+    "verb": "sich irren",
+    "prep": "in",
+    "kase": "Dat",
+    "uk": "помилятися щодо",
+    "example": "Sandra irrt sich in der Uhrzeit.",
+    "exampleUk": "Сандра помиляється щодо часу."
+  },
+  {
+    "id": "kämpfen-für-akk",
+    "verb": "kämpfen",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "боротися за",
+    "example": "Die Arbeiter kämpfen für höheren Lohn.",
+    "exampleUk": "Робітники борються за вищу платню."
+  },
+  {
+    "id": "kämpfen-um-akk",
+    "verb": "kämpfen",
+    "prep": "um",
+    "kase": "Akk",
+    "uk": "боротися за (життя, перемогу)",
+    "example": "Er kämpft um sein Leben.",
+    "exampleUk": "Він бореться за життя."
+  },
+  {
+    "id": "kennen-als-akk",
+    "verb": "kennen",
+    "prep": "als",
+    "kase": "Akk",
+    "uk": "знати як",
+    "example": "Wir kennen ihn als einen klugen Mann.",
+    "exampleUk": "Ми знаємо його як розумну людину."
+  },
+  {
+    "id": "klagen-über-akk",
+    "verb": "klagen",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "нарікати на",
+    "example": "Alle klagen über den Winter.",
+    "exampleUk": "Усі нарікають на зиму."
+  },
+  {
+    "id": "klingeln-an-dat",
+    "verb": "klingeln",
+    "prep": "an",
+    "kase": "Dat",
+    "uk": "дзвонити у (двері)",
+    "example": "Hat es an der Tür geklingelt?",
+    "exampleUk": "У двері дзвонили?"
+  },
+  {
+    "id": "klopfen-an-akk",
+    "verb": "klopfen",
+    "prep": "an",
+    "kase": "Akk",
+    "uk": "стукати в",
+    "example": "Jemand klopft an das Fenster.",
+    "exampleUk": "Хтось стукає у вікно."
+  },
+  {
+    "id": "kommen-auf-akk",
+    "verb": "kommen",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "додумуватися до",
+    "example": "Ich komme nicht auf die Lösung.",
+    "exampleUk": "Я не можу додуматися до розв’язку."
+  },
+  {
+    "id": "kommen-zu-dat",
+    "verb": "kommen",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "дійти до / знаходити час на",
+    "example": "Ich komme vor lauter Arbeit nicht zum Lesen.",
+    "exampleUk": "Через роботу я ніяк не дійду до читання."
+  },
+  {
+    "id": "sich-konzentrieren-auf-akk",
+    "verb": "sich konzentrieren",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "зосереджуватися на",
+    "example": "Konzentrier dich auf das Wichtige.",
+    "exampleUk": "Зосередься на головному."
+  },
+  {
+    "id": "sich-kümmern-um-akk",
+    "verb": "sich kümmern",
+    "prep": "um",
+    "kase": "Akk",
+    "uk": "піклуватися про",
+    "example": "Peter kümmert sich um seine Mutter.",
+    "exampleUk": "Петер піклується про маму."
+  },
+  {
+    "id": "lachen-über-akk",
+    "verb": "lachen",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "сміятися з",
+    "example": "Warum lacht ihr über ihn?",
+    "exampleUk": "Чому ви з нього смієтеся?"
+  },
+  {
+    "id": "leben-für-akk",
+    "verb": "leben",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "жити заради",
+    "example": "Johanna lebt für ihre Musik.",
+    "exampleUk": "Йоганна живе заради музики."
+  },
+  {
+    "id": "leben-von-dat",
+    "verb": "leben",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "жити з / на щось",
+    "example": "Von Liebe allein kann man nicht leben.",
+    "exampleUk": "Самою любов’ю ситий не будеш."
+  },
+  {
+    "id": "leiden-an-dat",
+    "verb": "leiden",
+    "prep": "an",
+    "kase": "Dat",
+    "uk": "страждати на (хворобу)",
+    "example": "Viele leiden an Kopfschmerzen.",
+    "exampleUk": "Багато хто страждає на головний біль."
+  },
+  {
+    "id": "leiden-unter-dat",
+    "verb": "leiden",
+    "prep": "unter",
+    "kase": "Dat",
+    "uk": "страждати від",
+    "example": "Margot leidet unter dem Lärm.",
+    "exampleUk": "Марґот страждає від шуму."
+  },
+  {
+    "id": "liefern-an-akk",
+    "verb": "liefern",
+    "prep": "an",
+    "kase": "Akk",
+    "uk": "постачати / доставляти",
+    "example": "Die Ware wird an den Kunden geliefert.",
+    "exampleUk": "Товар доставляють клієнту."
+  },
+  {
+    "id": "liegen-an-dat",
+    "verb": "liegen",
+    "prep": "an",
+    "kase": "Dat",
+    "uk": "бути причиною / залежати від",
+    "example": "Meine Müdigkeit liegt an dem Wetter.",
+    "exampleUk": "Моя втома через погоду."
+  },
+  {
+    "id": "meinen-zu-dat",
+    "verb": "meinen",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "мати думку щодо",
+    "example": "Was meinst du zu dem neuen Chef?",
+    "exampleUk": "Що ти думаєш про нового шефа?"
+  },
+  {
+    "id": "sich-melden-bei-dat",
+    "verb": "sich melden",
+    "prep": "bei",
+    "kase": "Dat",
+    "uk": "вийти на зв’язок із",
+    "example": "Du sollst dich bei deiner Schwester melden.",
+    "exampleUk": "Тобі треба вийти на зв’язок із сестрою."
+  },
+  {
+    "id": "nachdenken-über-akk",
+    "verb": "nachdenken",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "обдумувати",
+    "example": "Petra denkt über ihr Leben nach.",
+    "exampleUk": "Петра обдумує своє життя."
+  },
+  {
+    "id": "sich-orientieren-an-dat",
+    "verb": "sich orientieren",
+    "prep": "an",
+    "kase": "Dat",
+    "uk": "орієнтуватися на",
+    "example": "Bea orientiert sich an ihrer Schwester.",
+    "exampleUk": "Беа орієнтується на сестру."
+  },
+  {
+    "id": "passen-zu-dat",
+    "verb": "passen",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "пасувати до",
+    "example": "Dieses Hemd passt nicht zu der Hose.",
+    "exampleUk": "Ця сорочка не пасує до штанів."
+  },
+  {
+    "id": "protestieren-gegen-akk",
+    "verb": "protestieren",
+    "prep": "gegen",
+    "kase": "Akk",
+    "uk": "протестувати проти",
+    "example": "Sie protestieren gegen die Politik.",
+    "exampleUk": "Вони протестують проти політики."
+  },
+  {
+    "id": "sich-rächen-an-dat",
+    "verb": "sich rächen",
+    "prep": "an",
+    "kase": "Dat",
+    "uk": "мстити комусь",
+    "example": "Ich werde mich an dir rächen.",
+    "exampleUk": "Я тобі помщуся."
+  },
+  {
+    "id": "sich-rächen-für-akk",
+    "verb": "sich rächen",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "мстити за",
+    "example": "Sie will sich für die Lüge rächen.",
+    "exampleUk": "Вона хоче помститися за брехню."
+  },
+  {
+    "id": "reagieren-auf-akk",
+    "verb": "reagieren",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "реагувати на",
+    "example": "Ich reagiere auf Nüsse allergisch.",
+    "exampleUk": "У мене алергія на горіхи."
+  },
+  {
+    "id": "rechnen-mit-dat",
+    "verb": "rechnen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "розраховувати на / зважати на",
+    "example": "Die Firma rechnet mit einem Gewinn.",
+    "exampleUk": "Фірма розраховує на прибуток."
+  },
+  {
+    "id": "regieren-über-akk",
+    "verb": "regieren",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "правити",
+    "example": "Sie regieren über das Land.",
+    "exampleUk": "Вони правлять країною."
+  },
+  {
+    "id": "retten-aus-dat",
+    "verb": "retten",
+    "prep": "aus",
+    "kase": "Dat",
+    "uk": "рятувати з",
+    "example": "Man rettet die Gäste aus der Not.",
+    "exampleUk": "Гостей рятують із біди."
+  },
+  {
+    "id": "riechen-nach-dat",
+    "verb": "riechen",
+    "prep": "nach",
+    "kase": "Dat",
+    "uk": "пахнути чимсь",
+    "example": "Hier riecht es nach Kuchen.",
+    "exampleUk": "Тут пахне пирогом."
+  },
+  {
+    "id": "rufen-um-akk",
+    "verb": "rufen",
+    "prep": "um",
+    "kase": "Akk",
+    "uk": "кликати / просити про",
+    "example": "Berta ruft um Hilfe.",
+    "exampleUk": "Берта кличе на допомогу."
+  },
+  {
+    "id": "sagen-über-akk",
+    "verb": "sagen",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "казати про",
+    "example": "Was hat er über mich gesagt?",
+    "exampleUk": "Що він сказав про мене?"
+  },
+  {
+    "id": "sagen-zu-dat",
+    "verb": "sagen",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "казати щодо",
+    "example": "Was sagst du zu meiner Frisur?",
+    "exampleUk": "Що скажеш про мою зачіску?"
+  },
+  {
+    "id": "sammeln-für-akk",
+    "verb": "sammeln",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "збирати для / на",
+    "example": "Die Kinder sammeln für ein Fest.",
+    "exampleUk": "Діти збирають на свято."
+  },
+  {
+    "id": "schalten-auf-akk",
+    "verb": "schalten",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "перемикати на",
+    "example": "Schalt bitte auf das zweite Programm.",
+    "exampleUk": "Перемкни, будь ласка, на другий канал."
+  },
+  {
+    "id": "sich-schämen-für-akk",
+    "verb": "sich schämen",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "соромитися за",
+    "example": "Ich schäme mich für den Fehler.",
+    "exampleUk": "Мені соромно за помилку."
+  },
+  {
+    "id": "sich-scheiden-lassen-von-dat",
+    "verb": "sich scheiden lassen",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "розлучатися з",
+    "example": "Er lässt sich von ihr scheiden.",
+    "exampleUk": "Він із нею розлучається."
+  },
+  {
+    "id": "schicken-an-akk",
+    "verb": "schicken",
+    "prep": "an",
+    "kase": "Akk",
+    "uk": "надсилати комусь",
+    "example": "Schickst du das Paket an deinen Bruder?",
+    "exampleUk": "Ти надсилаєш пакунок братові?"
+  },
+  {
+    "id": "schießen-auf-akk",
+    "verb": "schießen",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "стріляти по",
+    "example": "Man schießt auf das Tor.",
+    "exampleUk": "Стріляють по воротах."
+  },
+  {
+    "id": "schimpfen-über-akk",
+    "verb": "schimpfen",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "лаяти / нарікати на",
+    "example": "Viele schimpfen über die Politik.",
+    "exampleUk": "Багато хто нарікає на політику."
+  },
+  {
+    "id": "schließen-aus-dat",
+    "verb": "schließen",
+    "prep": "aus",
+    "kase": "Dat",
+    "uk": "робити висновок із",
+    "example": "Aus deiner Stimme schließe ich, dass du müde bist.",
+    "exampleUk": "З твого голосу я роблю висновок, що ти втомився."
+  },
+  {
+    "id": "schmecken-nach-dat",
+    "verb": "schmecken",
+    "prep": "nach",
+    "kase": "Dat",
+    "uk": "мати смак",
+    "example": "Der Tee schmeckt nach Minze.",
+    "exampleUk": "Чай має смак м’яти."
+  },
+  {
+    "id": "schützen-gegen-akk",
+    "verb": "schützen",
+    "prep": "gegen",
+    "kase": "Akk",
+    "uk": "захищати проти",
+    "example": "Die Impfung schützt gegen Grippe.",
+    "exampleUk": "Щеплення захищає від грипу."
+  },
+  {
+    "id": "schützen-vor-dat",
+    "verb": "schützen",
+    "prep": "vor",
+    "kase": "Dat",
+    "uk": "захищати від",
+    "example": "Wie schützt man Geld vor Inflation?",
+    "exampleUk": "Як захистити гроші від інфляції?"
+  },
+  {
+    "id": "schweigen-zu-dat",
+    "verb": "schweigen",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "мовчати щодо",
+    "example": "Der Angeklagte schweigt zu dem Vorwurf.",
+    "exampleUk": "Обвинувачений мовчить щодо звинувачення."
+  },
+  {
+    "id": "sehen-nach-dat",
+    "verb": "sehen",
+    "prep": "nach",
+    "kase": "Dat",
+    "uk": "глянути / перевірити",
+    "example": "Siehst du bitte nach den Kindern?",
+    "exampleUk": "Глянь, будь ласка, як там діти."
+  },
+  {
+    "id": "sich-sehnen-nach-dat",
+    "verb": "sich sehnen",
+    "prep": "nach",
+    "kase": "Dat",
+    "uk": "тужити за",
+    "example": "Ich sehne mich nach dir.",
+    "exampleUk": "Я сумую за тобою."
+  },
+  {
+    "id": "siegen-über-akk",
+    "verb": "siegen",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "перемагати",
+    "example": "Das Gefühl siegt über den Verstand.",
+    "exampleUk": "Почуття перемагає розум."
+  },
+  {
+    "id": "sorgen-für-akk",
+    "verb": "sorgen",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "дбати про",
+    "example": "Anna sorgt für ihren Sohn.",
+    "exampleUk": "Анна дбає про сина."
+  },
+  {
+    "id": "sich-sorgen-um-akk",
+    "verb": "sich sorgen",
+    "prep": "um",
+    "kase": "Akk",
+    "uk": "турбуватися про",
+    "example": "Die Großmutter sorgt sich um mich.",
+    "exampleUk": "Бабуся турбується про мене."
+  },
+  {
+    "id": "sparen-auf-für-akk",
+    "verb": "sparen",
+    "prep": "auf/für",
+    "kase": "Akk",
+    "uk": "відкладати гроші на",
+    "example": "Wir sparen für eine Reise.",
+    "exampleUk": "Ми відкладаємо на подорож."
+  },
+  {
+    "id": "spielen-um-akk",
+    "verb": "spielen",
+    "prep": "um",
+    "kase": "Akk",
+    "uk": "грати за (місце, ставку)",
+    "example": "Das Team spielt um den dritten Platz.",
+    "exampleUk": "Команда грає за третє місце."
+  },
+  {
+    "id": "sprechen-mit-dat",
+    "verb": "sprechen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "говорити з",
+    "example": "Wann sprichst du mit deiner Schwester?",
+    "exampleUk": "Коли ти поговориш із сестрою?"
+  },
+  {
+    "id": "sprechen-über-akk",
+    "verb": "sprechen",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "говорити про",
+    "example": "Wir müssen über den Plan sprechen.",
+    "exampleUk": "Нам треба поговорити про план."
+  },
+  {
+    "id": "sprechen-von-dat",
+    "verb": "sprechen",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "згадувати / говорити про",
+    "example": "Nino hat von dir gesprochen.",
+    "exampleUk": "Ніно говорив про тебе."
+  },
+  {
+    "id": "staunen-über-akk",
+    "verb": "staunen",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "дивуватися",
+    "example": "Maxi staunt über die Tiere.",
+    "exampleUk": "Максі дивується тваринам."
+  },
+  {
+    "id": "sterben-an-dat",
+    "verb": "sterben",
+    "prep": "an",
+    "kase": "Dat",
+    "uk": "помирати від",
+    "example": "Er stirbt an einem Herzinfarkt.",
+    "exampleUk": "Він помирає від інфаркту."
+  },
+  {
+    "id": "stimmen-für-akk",
+    "verb": "stimmen",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "голосувати за",
+    "example": "Niemand hat für den Kandidaten gestimmt.",
+    "exampleUk": "Ніхто не проголосував за кандидата."
+  },
+  {
+    "id": "stinken-nach-dat",
+    "verb": "stinken",
+    "prep": "nach",
+    "kase": "Dat",
+    "uk": "смердіти чимсь",
+    "example": "Hier stinkt es nach altem Fett.",
+    "exampleUk": "Тут тхне старим жиром."
+  },
+  {
+    "id": "stören-bei-dat",
+    "verb": "stören",
+    "prep": "bei",
+    "kase": "Dat",
+    "uk": "заважати під час",
+    "example": "Bitte stör mich nicht bei dem Gespräch.",
+    "exampleUk": "Будь ласка, не заважай мені під час розмови."
+  },
+  {
+    "id": "streben-nach-dat",
+    "verb": "streben",
+    "prep": "nach",
+    "kase": "Dat",
+    "uk": "прагнути",
+    "example": "Sie strebt nach einem besseren Leben.",
+    "exampleUk": "Вона прагне кращого життя."
+  },
+  {
+    "id": "streiken-für-akk",
+    "verb": "streiken",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "страйкувати за",
+    "example": "Die Arbeiter streiken für höhere Löhne.",
+    "exampleUk": "Робітники страйкують за вищу платню."
+  },
+  {
+    "id": "sich-streiten-mit-dat",
+    "verb": "sich streiten",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "сваритися з",
+    "example": "Sabine streitet oft mit ihrem Freund.",
+    "exampleUk": "Сабіне часто свариться з другом."
+  },
+  {
+    "id": "sich-streiten-über-akk",
+    "verb": "sich streiten",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "сваритися через",
+    "example": "Sie streiten über das Putzen.",
+    "exampleUk": "Вони сваряться через прибирання."
+  },
+  {
+    "id": "suchen-nach-dat",
+    "verb": "suchen",
+    "prep": "nach",
+    "kase": "Dat",
+    "uk": "шукати",
+    "example": "Alle suchen nach einer Wohnung.",
+    "exampleUk": "Усі шукають квартиру."
+  },
+  {
+    "id": "tauschen-gegen-akk",
+    "verb": "tauschen",
+    "prep": "gegen",
+    "kase": "Akk",
+    "uk": "міняти на",
+    "example": "Wer tauscht sein Leben gegen ein anderes?",
+    "exampleUk": "Хто виміняє своє життя на інше?"
+  },
+  {
+    "id": "teilen-in-akk",
+    "verb": "teilen",
+    "prep": "in",
+    "kase": "Akk",
+    "uk": "ділити на",
+    "example": "Wir teilen den Kuchen in acht Stücke.",
+    "exampleUk": "Ми ділимо пиріг на вісім шматків."
+  },
+  {
+    "id": "teilnehmen-an-dat",
+    "verb": "teilnehmen",
+    "prep": "an",
+    "kase": "Dat",
+    "uk": "брати участь у",
+    "example": "Lena nimmt an dem Wettbewerb teil.",
+    "exampleUk": "Лена бере участь у змаганні."
+  },
+  {
+    "id": "telefonieren-mit-dat",
+    "verb": "telefonieren",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "телефонувати з (кимось)",
+    "example": "Chrissy telefoniert mit ihrer Freundin.",
+    "exampleUk": "Кріссі розмовляє по телефону з подругою."
+  },
+  {
+    "id": "trauern-um-akk",
+    "verb": "trauern",
+    "prep": "um",
+    "kase": "Akk",
+    "uk": "сумувати за",
+    "example": "Die Firma trauert um den Kollegen.",
+    "exampleUk": "Фірма сумує за колегою."
+  },
+  {
+    "id": "träumen-von-dat",
+    "verb": "träumen",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "мріяти про",
+    "example": "Viele träumen von einem Garten.",
+    "exampleUk": "Багато хто мріє про сад."
+  },
+  {
+    "id": "sich-treffen-mit-dat",
+    "verb": "sich treffen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "зустрічатися з",
+    "example": "Später treffe ich mich mit meinem Mann.",
+    "exampleUk": "Пізніше я зустрічаюся з чоловіком."
+  },
+  {
+    "id": "sich-trennen-von-dat",
+    "verb": "sich trennen",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "розлучатися / розставатися з",
+    "example": "Ralf trennt sich von seiner Freundin.",
+    "exampleUk": "Ральф розлучається з подругою."
+  },
+  {
+    "id": "trinken-auf-akk",
+    "verb": "trinken",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "пити за",
+    "example": "Trinken wir auf dein Wohl.",
+    "exampleUk": "Вип’ємо за твоє здоров’я."
+  },
+  {
+    "id": "überraschen-mit-dat",
+    "verb": "überraschen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "дивувати чимсь",
+    "example": "Er überrascht sie mit einem Geschenk.",
+    "exampleUk": "Він дивує її подарунком."
+  },
+  {
+    "id": "überreden-zu-dat",
+    "verb": "überreden",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "умовляти на",
+    "example": "Darf ich Sie zu einem Tee überreden?",
+    "exampleUk": "Можна вмовити вас на чай?"
+  },
+  {
+    "id": "übersetzen-aus-dat",
+    "verb": "übersetzen",
+    "prep": "aus",
+    "kase": "Dat",
+    "uk": "перекладати з",
+    "example": "Sie übersetzt den Text aus dem Englischen.",
+    "exampleUk": "Вона перекладає текст з англійської."
+  },
+  {
+    "id": "übersetzen-in-akk",
+    "verb": "übersetzen",
+    "prep": "in",
+    "kase": "Akk",
+    "uk": "перекладати на",
+    "example": "Das Buch wird in viele Sprachen übersetzt.",
+    "exampleUk": "Книжку перекладають багатьма мовами."
+  },
+  {
+    "id": "übertragen-auf-akk",
+    "verb": "übertragen",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "переносити на",
+    "example": "Das kann man nicht auf jeden übertragen.",
+    "exampleUk": "Це не можна переносити на кожного."
+  },
+  {
+    "id": "überweisen-auf-akk",
+    "verb": "überweisen",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "переказувати на (рахунок)",
+    "example": "Bitte überweisen Sie das Geld auf mein Konto.",
+    "exampleUk": "Будь ласка, перекажіть гроші на мій рахунок."
+  },
+  {
+    "id": "überzeugen-von-dat",
+    "verb": "überzeugen",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "переконувати в",
+    "example": "Ich überzeuge ihn von meiner Idee.",
+    "exampleUk": "Я переконую його у своїй ідеї."
+  },
+  {
+    "id": "sich-umdrehen-nach-dat",
+    "verb": "sich umdrehen",
+    "prep": "nach",
+    "kase": "Dat",
+    "uk": "озиратися на",
+    "example": "Lina dreht sich nach dem Geräusch um.",
+    "exampleUk": "Ліна озирається на звук."
+  },
+  {
+    "id": "sich-unterhalten-mit-dat",
+    "verb": "sich unterhalten",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "розмовляти з",
+    "example": "Gerd unterhält sich mit der Kollegin.",
+    "exampleUk": "Ґерд розмовляє з колегою."
+  },
+  {
+    "id": "sich-unterhalten-über-akk",
+    "verb": "sich unterhalten",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "розмовляти про",
+    "example": "Wir unterhalten uns über den Film.",
+    "exampleUk": "Ми розмовляємо про фільм."
+  },
+  {
+    "id": "unterrichten-in-dat",
+    "verb": "unterrichten",
+    "prep": "in",
+    "kase": "Dat",
+    "uk": "викладати (предмет)",
+    "example": "Sie unterrichtet in Mathematik.",
+    "exampleUk": "Вона викладає математику."
+  },
+  {
+    "id": "sich-unterscheiden-von-dat",
+    "verb": "sich unterscheiden",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "відрізнятися від",
+    "example": "Julia unterscheidet sich von ihrer Schwester.",
+    "exampleUk": "Юлія відрізняється від сестри."
+  },
+  {
+    "id": "untersuchen-auf-akk",
+    "verb": "untersuchen",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "перевіряти на",
+    "example": "Das Wasser wird auf Bakterien untersucht.",
+    "exampleUk": "Воду перевіряють на бактерії."
+  },
+  {
+    "id": "sich-verabreden-mit-dat",
+    "verb": "sich verabreden",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "домовлятися про зустріч із",
+    "example": "Leon verabredet sich mit Maja.",
+    "exampleUk": "Леон домовляється про зустріч із Маєю."
+  },
+  {
+    "id": "sich-verabschieden-von-dat",
+    "verb": "sich verabschieden",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "прощатися з",
+    "example": "Darf ich mich von Ihnen verabschieden?",
+    "exampleUk": "Можна з вами попрощатися?"
+  },
+  {
+    "id": "sich-verändern-zu-dat",
+    "verb": "sich verändern",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "змінюватися на",
+    "example": "Er verändert sich zum Positiven.",
+    "exampleUk": "Він змінюється на краще."
+  },
+  {
+    "id": "verbinden-mit-dat",
+    "verb": "verbinden",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "з’єднувати з",
+    "example": "Können Sie mich mit Herrn Mayr verbinden?",
+    "exampleUk": "Можете з’єднати мене з паном Майром?"
+  },
+  {
+    "id": "verdienen-mit-dat",
+    "verb": "verdienen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "заробляти чимсь",
+    "example": "Mit seiner Arbeit verdient er viel Geld.",
+    "exampleUk": "Своєю роботою він заробляє багато грошей."
+  },
+  {
+    "id": "verfügen-über-akk",
+    "verb": "verfügen",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "мати у своєму розпорядженні",
+    "example": "Heute verfügt er über ein Haus.",
+    "exampleUk": "Сьогодні він має будинок."
+  },
+  {
+    "id": "vergleichen-mit-dat",
+    "verb": "vergleichen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "порівнювати з",
+    "example": "Vergleich dich nicht immer mit anderen.",
+    "exampleUk": "Не порівнюй себе завжди з іншими."
+  },
+  {
+    "id": "verheimlichen-vor-dat",
+    "verb": "verheimlichen",
+    "prep": "vor",
+    "kase": "Dat",
+    "uk": "приховувати від",
+    "example": "Das musst du vor mir nicht verheimlichen.",
+    "exampleUk": "Від мене це ховати не треба."
+  },
+  {
+    "id": "verklagen-auf-akk",
+    "verb": "verklagen",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "позивати з вимогою",
+    "example": "Ich verklage ihn auf Schadenersatz.",
+    "exampleUk": "Я позиваю його з вимогою відшкодування."
+  },
+  {
+    "id": "verlangen-nach-dat",
+    "verb": "verlangen",
+    "prep": "nach",
+    "kase": "Dat",
+    "uk": "вимагати / кликати",
+    "example": "Frau Hannig verlangt nach dem Anwalt.",
+    "exampleUk": "Пані Ганніґ кличе адвоката."
+  },
+  {
+    "id": "verlängern-auf-akk",
+    "verb": "verlängern",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "подовжувати до",
+    "example": "Die Arbeitszeit wird auf sechs Tage verlängert.",
+    "exampleUk": "Робочий час подовжують до шести днів."
+  },
+  {
+    "id": "verlängern-um-akk",
+    "verb": "verlängern",
+    "prep": "um",
+    "kase": "Akk",
+    "uk": "подовжувати на (термін)",
+    "example": "Können Sie das Visum um zwei Monate verlängern?",
+    "exampleUk": "Можете подовжити візу на два місяці?"
+  },
+  {
+    "id": "sich-verlassen-auf-akk",
+    "verb": "sich verlassen",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "покладатися на",
+    "example": "Auf meine Freundin kann ich mich verlassen.",
+    "exampleUk": "На подругу я можу покластися."
+  },
+  {
+    "id": "sich-verlieben-in-akk",
+    "verb": "sich verlieben",
+    "prep": "in",
+    "kase": "Akk",
+    "uk": "закохуватися в",
+    "example": "Birgit verliebt sich in meinen Bruder.",
+    "exampleUk": "Бірґіт закохується в мого брата."
+  },
+  {
+    "id": "sich-verloben-mit-dat",
+    "verb": "sich verloben",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "заручатися з",
+    "example": "Sie will sich mit ihm verloben.",
+    "exampleUk": "Вона хоче з ним заручитися."
+  },
+  {
+    "id": "vermieten-an-akk",
+    "verb": "vermieten",
+    "prep": "an",
+    "kase": "Akk",
+    "uk": "здавати в найм",
+    "example": "Julian vermietet die Wohnung an seinen Bruder.",
+    "exampleUk": "Юліан здає квартиру братові."
+  },
+  {
+    "id": "veröffentlichen-bei-dat",
+    "verb": "veröffentlichen",
+    "prep": "bei",
+    "kase": "Dat",
+    "uk": "публікувати у (видавництві)",
+    "example": "Sie veröffentlicht den Roman bei einem kleinen Verlag.",
+    "exampleUk": "Книжка виходить у невеликому видавництві."
+  },
+  {
+    "id": "verraten-an-akk",
+    "verb": "verraten",
+    "prep": "an",
+    "kase": "Akk",
+    "uk": "видавати (комусь)",
+    "example": "Der Soldat wird an den Feind verraten.",
+    "exampleUk": "Солдата видають ворогу."
+  },
+  {
+    "id": "verschieben-auf-akk",
+    "verb": "verschieben",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "переносити на",
+    "example": "Wir verschieben den Termin auf Freitag.",
+    "exampleUk": "Ми переносимо зустріч на п’ятницю."
+  },
+  {
+    "id": "versichern-gegen-akk",
+    "verb": "versichern",
+    "prep": "gegen",
+    "kase": "Akk",
+    "uk": "страхувати від",
+    "example": "Wir versichern das Haus gegen Feuer.",
+    "exampleUk": "Ми страхуємо будинок від пожежі."
+  },
+  {
+    "id": "sich-versöhnen-mit-dat",
+    "verb": "sich versöhnen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "миритися з",
+    "example": "Versöhn dich mit deiner Familie.",
+    "exampleUk": "Помирися з родиною."
+  },
+  {
+    "id": "sich-verstecken-vor-dat",
+    "verb": "sich verstecken",
+    "prep": "vor",
+    "kase": "Dat",
+    "uk": "ховатися від",
+    "example": "Warum versteckst du dich vor mir?",
+    "exampleUk": "Чому ти від мене ховаєшся?"
+  },
+  {
+    "id": "sich-verstehen-mit-dat",
+    "verb": "sich verstehen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "ладнати з",
+    "example": "Wie verstehst du dich mit deinen Eltern?",
+    "exampleUk": "Як ти ладнаєш із батьками?"
+  },
+  {
+    "id": "verstehen-von-dat",
+    "verb": "verstehen",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "розумітися на",
+    "example": "Tom versteht nichts von Kindern.",
+    "exampleUk": "Том нічого не тямить у дітях."
+  },
+  {
+    "id": "sich-verteidigen-gegen-akk",
+    "verb": "sich verteidigen",
+    "prep": "gegen",
+    "kase": "Akk",
+    "uk": "захищатися від",
+    "example": "Er verteidigt sich gegen die Vorwürfe.",
+    "exampleUk": "Він захищається від докорів."
+  },
+  {
+    "id": "sich-vertragen-mit-dat",
+    "verb": "sich vertragen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "ладнати з",
+    "example": "Wir vertragen uns mit den Nachbarn.",
+    "exampleUk": "Ми ладнаємо з сусідами."
+  },
+  {
+    "id": "vertrauen-auf-akk",
+    "verb": "vertrauen",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "покладатися на",
+    "example": "Manchmal muss man auf andere vertrauen.",
+    "exampleUk": "Іноді треба покластися на інших."
+  },
+  {
+    "id": "verurteilen-zu-dat",
+    "verb": "verurteilen",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "засуджувати до",
+    "example": "Man verurteilt ihn zu einer Geldstrafe.",
+    "exampleUk": "Його засуджують до штрафу."
+  },
+  {
+    "id": "verwechseln-mit-dat",
+    "verb": "verwechseln",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "плутати з",
+    "example": "Sie verwechselt mich mit meiner Schwester.",
+    "exampleUk": "Вона плутає мене з моєю сестрою."
+  },
+  {
+    "id": "verwenden-als-akk",
+    "verb": "verwenden",
+    "prep": "als",
+    "kase": "Akk",
+    "uk": "використовувати як",
+    "example": "Thymian verwendet man als Gewürz.",
+    "exampleUk": "Чебрець використовують як приправу."
+  },
+  {
+    "id": "verzichten-auf-akk",
+    "verb": "verzichten",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "відмовлятися від",
+    "example": "Ernst verzichtet auf den Gewinn.",
+    "exampleUk": "Ернст відмовляється від виграшу."
+  },
+  {
+    "id": "sich-vorbereiten-auf-akk",
+    "verb": "sich vorbereiten",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "готуватися до",
+    "example": "Hast du dich auf die Prüfung vorbereitet?",
+    "exampleUk": "Ти підготувався до іспиту?"
+  },
+  {
+    "id": "sich-etwas-vorstellen-unter-dat",
+    "verb": "sich etwas vorstellen",
+    "prep": "unter",
+    "kase": "Dat",
+    "uk": "уявляти собі під (цим)",
+    "example": "Was stellst du dir unter Glück vor?",
+    "exampleUk": "Що ти уявляєш під щастям?"
+  },
+  {
+    "id": "wählen-zu-dat",
+    "verb": "wählen",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "обирати (кимсь)",
+    "example": "Sie wählen Ines zur Sprecherin.",
+    "exampleUk": "Вони обирають Інес старостою."
+  },
+  {
+    "id": "warnen-vor-dat",
+    "verb": "warnen",
+    "prep": "vor",
+    "kase": "Dat",
+    "uk": "попереджати про",
+    "example": "Die Meteorologen warnen vor starkem Regen.",
+    "exampleUk": "Метеорологи попереджають про сильний дощ."
+  },
+  {
+    "id": "warten-auf-akk",
+    "verb": "warten",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "чекати на",
+    "example": "Wir warten auf den Bus.",
+    "exampleUk": "Я чекаю на брата."
+  },
+  {
+    "id": "warten-mit-dat",
+    "verb": "warten",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "зачекати з",
+    "example": "Warte noch mit der Kündigung.",
+    "exampleUk": "Зачекай ще зі звільненням."
+  },
+  {
+    "id": "sich-wehren-gegen-akk",
+    "verb": "sich wehren",
+    "prep": "gegen",
+    "kase": "Akk",
+    "uk": "опиратися",
+    "example": "Du musst dich gegen die Ungerechtigkeit wehren.",
+    "exampleUk": "Тобі треба опиратися несправедливості."
+  },
+  {
+    "id": "weinen-über-akk",
+    "verb": "weinen",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "плакати через",
+    "example": "Andi weint über den Verlust.",
+    "exampleUk": "Анді плаче через втрату."
+  },
+  {
+    "id": "weitergeben-an-akk",
+    "verb": "weitergeben",
+    "prep": "an",
+    "kase": "Akk",
+    "uk": "передавати",
+    "example": "Der Polizist gibt die Information an die Presse weiter.",
+    "exampleUk": "Поліцейський передає інформацію пресі."
+  },
+  {
+    "id": "werben-für-akk",
+    "verb": "werben",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "рекламувати",
+    "example": "Die Firma wirbt für den neuen Computer.",
+    "exampleUk": "Фірма рекламує новий комп’ютер."
+  },
+  {
+    "id": "werden-aus-dat",
+    "verb": "werden",
+    "prep": "aus",
+    "kase": "Dat",
+    "uk": "ставатися з (кимсь)",
+    "example": "Was ist aus deiner Freundin geworden?",
+    "exampleUk": "Що сталося з твоєю подругою?"
+  },
+  {
+    "id": "werden-zu-dat",
+    "verb": "werden",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "ставати чимсь",
+    "example": "Das kann noch zu einem Problem werden.",
+    "exampleUk": "Це ще може стати проблемою."
+  },
+  {
+    "id": "wetten-um-akk",
+    "verb": "wetten",
+    "prep": "um",
+    "kase": "Akk",
+    "uk": "битися об заклад на",
+    "example": "Ich wette um einen Kaffee, dass das stimmt.",
+    "exampleUk": "Б’юся об заклад на каву, що це правда."
+  },
+  {
+    "id": "wissen-über-akk",
+    "verb": "wissen",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "знати про",
+    "example": "Was weißt du über den Skandal?",
+    "exampleUk": "Що ти знаєш про скандал?"
+  },
+  {
+    "id": "wissen-von-dat",
+    "verb": "wissen",
+    "prep": "von",
+    "kase": "Dat",
+    "uk": "знати про (існування)",
+    "example": "Von diesem Geheimnis weiß ich nichts.",
+    "exampleUk": "Про цю таємницю я нічого не знаю."
+  },
+  {
+    "id": "sich-wundern-über-akk",
+    "verb": "sich wundern",
+    "prep": "über",
+    "kase": "Akk",
+    "uk": "дивуватися",
+    "example": "Man wundert sich über die Geduld der Eltern.",
+    "exampleUk": "Дивуєшся терпінню батьків."
+  },
+  {
+    "id": "zahlen-für-akk",
+    "verb": "zahlen",
+    "prep": "für",
+    "kase": "Akk",
+    "uk": "платити за",
+    "example": "Ich zahle für den Schaden.",
+    "exampleUk": "Я плачу за шкоду."
+  },
+  {
+    "id": "zählen-auf-akk",
+    "verb": "zählen",
+    "prep": "auf",
+    "kase": "Akk",
+    "uk": "розраховувати на (людину)",
+    "example": "Wir zählen auf dich.",
+    "exampleUk": "Ми на тебе розраховуємо."
+  },
+  {
+    "id": "zögern-mit-dat",
+    "verb": "zögern",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "зволікати з",
+    "example": "Er zögert mit seiner Entscheidung.",
+    "exampleUk": "Він зволікає з рішенням."
+  },
+  {
+    "id": "zufrieden-sein-mit-dat",
+    "verb": "zufrieden sein",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "бути задоволеним",
+    "example": "Mit meinem Leben bin ich zufrieden.",
+    "exampleUk": "Своїм життям я задоволений."
+  },
+  {
+    "id": "zurechtkommen-mit-dat",
+    "verb": "zurechtkommen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "давати собі раду з",
+    "example": "Wie kommst du mit der neuen Kollegin zurecht?",
+    "exampleUk": "Як ти ладнаєш із новою колегою?"
+  },
+  {
+    "id": "zusammenhängen-mit-dat",
+    "verb": "zusammenhängen",
+    "prep": "mit",
+    "kase": "Dat",
+    "uk": "бути пов’язаним із",
+    "example": "Deine Laune hängt mit der Arbeit zusammen.",
+    "exampleUk": "Твій настрій пов’язаний із роботою."
+  },
+  {
+    "id": "zusehen-bei-dat",
+    "verb": "zusehen",
+    "prep": "bei",
+    "kase": "Dat",
+    "uk": "спостерігати за",
+    "example": "Siehst du mir bei dem Training zu?",
+    "exampleUk": "Подивишся, як я тренуюся?"
+  },
+  {
+    "id": "zweifeln-an-dat",
+    "verb": "zweifeln",
+    "prep": "an",
+    "kase": "Dat",
+    "uk": "сумніватися в",
+    "example": "Sie zweifelt an seiner Geschichte.",
+    "exampleUk": "Вона сумнівається в його історії."
+  },
+  {
+    "id": "zwingen-zu-dat",
+    "verb": "zwingen",
+    "prep": "zu",
+    "kase": "Dat",
+    "uk": "змушувати до",
+    "example": "Man kann niemanden zum Glück zwingen.",
+    "exampleUk": "Нікого не змусиш бути щасливим."
+  }
+]
