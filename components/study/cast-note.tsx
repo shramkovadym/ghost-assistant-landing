@@ -1,4 +1,25 @@
-import type { CastId, CastLine } from "@/lib/german/cheer";
+import type { CastId, CastLine, Gag } from "@/lib/german/cheer";
+
+export function MitunyaGag({ gag }: { gag: Gag | null }) {
+  if (!gag) return null;
+  if (gag === "stamp") return <span className="mitunya-gag mitunya-stamp" aria-hidden>ТАК</span>;
+  if (gag === "coffee") return <span className="mitunya-gag mitunya-coffee" aria-hidden>☕</span>;
+  if (gag === "cat") return <span className="mitunya-gag mitunya-cat" aria-hidden>🐱</span>;
+  if (gag === "crown") return <span className="mitunya-gag mitunya-crown" aria-hidden>👑</span>;
+  if (gag === "scraps") {
+    return (
+      <span className="mitunya-gag mitunya-scraps" aria-hidden>
+        {["✦", "☕", "♡", "★", "✦", "♡"].map((mark, index) => (
+          <i key={mark + index} style={{ animationDelay: `${index * 0.08}s` }}>{mark}</i>
+        ))}
+      </span>
+    );
+  }
+  if (gag === "peel") return <span className="mitunya-gag mitunya-peel" aria-hidden>🍌</span>;
+  if (gag === "scribble") return <span className="mitunya-gag mitunya-scribble" aria-hidden>~~~</span>;
+  if (gag === "balloon") return <span className="mitunya-gag mitunya-balloon" aria-hidden>ой</span>;
+  return <span className="mitunya-gag mitunya-slip" aria-hidden>🙃</span>;
+}
 
 export function CastNote({ cast }: { cast: CastLine | null }) {
   if (!cast) return null;

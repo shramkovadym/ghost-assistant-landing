@@ -6,9 +6,36 @@ export const PRAISE = [
   "О, красиво, Мітюня, ще один у скарбничку!",
   "Без промахів, Мітюню!",
   "Зошит задоволений. І Мітька теж.",
+  "Оце так Мітюня! Прийменник аж підстрибнув.",
+  "Мітька, ти сьогодні в формі, як der Kaffee.",
+  "Так! Зошит мало не розлив какао від радості.",
+  "Мітюню, це було чисто, як свіжа сторінка.",
+  "Браво. Кіт-коректор навіть не дістав червону ручку.",
+  "Мітюня влучила, ніби знала цей рядок з пелюшок.",
+  "Ой, який акуратний відмінок. Тітка Датив аплодує чашкою.",
+  "Ще трохи, і зошит поставить тобі п’ятірку чорнилом.",
+  "Мітько, це не відповідь, це маленьке свято.",
+  "Так тримати. Навіть шеф дедлайнів відклав годинник.",
 ];
 
-export const SOFT_MISS = "Нічого, Мітюня, закинув у повторення — ще зловиш";
+export const MISSES = [
+  "Нічого, Мітюня, закинув у повторення — ще зловиш.",
+  "Ой, Мітько, прийменник вислизнув, як окріп з чашки.",
+  "Не страшно. Зошит уже підклав цю картку зверху.",
+  "Мітюню, це був майже шедевр. Майже.",
+  "Ну таке. Кіт перевернувся і зробив вигляд, що не бачив.",
+  "Записав у повторення. Там тепло і ніхто не кричить.",
+  "Мітька, відмінок сьогодні капризує. Завтра послухається.",
+  "Ой-ой, але зошит на твоєму боці. Чесно.",
+  "Промахнулась, як ложка повз какао. Ще буде ковток.",
+  "Нічого. Навіть пан Аккузатив інколи забуває, куди йти.",
+  "Мітюня, помилка вже в черзі і поводиться чемно.",
+  "Хех. Зошит ставить галочку «ще раз, але ніжно».",
+];
+
+export const HIT_GAGS = ["stamp", "coffee", "cat", "scraps", "crown"] as const;
+export const MISS_GAGS = ["peel", "scribble", "balloon", "slip"] as const;
+export type Gag = (typeof HIT_GAGS)[number] | (typeof MISS_GAGS)[number];
 
 const AKK = new Set(["für", "um", "durch", "ohne", "gegen"]);
 const DAT = new Set(["mit", "von", "zu", "bei", "aus"]);
@@ -22,12 +49,33 @@ export type CastLine = {
 };
 
 let lastPraise = -1;
+let lastMiss = -1;
+let lastGag = "";
+
+function pickNext<T>(list: readonly T[], last: number): { value: T; index: number } {
+  let index = Math.floor(Math.random() * list.length);
+  if (index === last) index = (index + 1) % list.length;
+  return { value: list[index], index };
+}
 
 export function nextPraise() {
-  let index = Math.floor(Math.random() * PRAISE.length);
-  if (index === lastPraise) index = (index + 1) % PRAISE.length;
-  lastPraise = index;
-  return PRAISE[index];
+  const picked = pickNext(PRAISE, lastPraise);
+  lastPraise = picked.index;
+  return picked.value;
+}
+
+export function nextMiss() {
+  const picked = pickNext(MISSES, lastMiss);
+  lastMiss = picked.index;
+  return picked.value;
+}
+
+export function nextGag(correct: boolean): Gag {
+  const list = correct ? HIT_GAGS : MISS_GAGS;
+  let index = Math.floor(Math.random() * list.length);
+  if (list[index] === lastGag) index = (index + 1) % list.length;
+  lastGag = list[index];
+  return list[index];
 }
 
 function prepsOf(item: StudyItem) {

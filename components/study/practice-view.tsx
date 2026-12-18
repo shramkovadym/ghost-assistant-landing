@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { CastNote } from "@/components/study/cast-note";
-import { castFor, nextPraise, SOFT_MISS, type CastLine } from "@/lib/german/cheer";
+import { CastNote, MitunyaGag } from "@/components/study/cast-note";
+import { castFor, nextGag, nextMiss, nextPraise, type CastLine, type Gag } from "@/lib/german/cheer";
 import { customItems } from "@/lib/german/items";
 import { addCoffee, noteSessionAnswer } from "@/lib/german/progress";
 import type { CustomList, StudyItem } from "@/lib/german/types";
@@ -119,7 +119,7 @@ export function PracticeView({
   const [seconds, setSeconds] = useState(0);
   const [quiz, setQuiz] = useState<QuizRound | null>(null);
   const [match, setMatch] = useState<MatchRound | null>(null);
-  const [cheer, setCheer] = useState<{ line: string; cast: CastLine | null } | null>(null);
+  const [cheer, setCheer] = useState<{ line: string; cast: CastLine | null; gag: Gag } | null>(null);
   const [confirmClear, setConfirmClear] = useState(false);
   const review = dataset === "mistakes";
 
@@ -221,7 +221,7 @@ export function PracticeView({
     const session = noteSessionAnswer(ok);
     setCheer(
       mitunya
-        ? { line: ok ? nextPraise() : SOFT_MISS, cast: castFor(item, session.run, timerOn) }
+        ? { line: ok ? nextPraise() : nextMiss(), cast: castFor(item, session.run, timerOn), gag: nextGag(ok) }
         : null,
     );
     setQuiz({
@@ -264,7 +264,7 @@ export function PracticeView({
     if (!ok) {
       onGrade(chosen.map((entry) => entry.itemId), false, review);
       noteSessionAnswer(false);
-      setCheer(mitunya ? { line: SOFT_MISS, cast: castFor(null, 0, timerOn) } : null);
+      setCheer(mitunya ? { line: nextMiss(), cast: castFor(null, 0, timerOn), gag: nextGag(false) } : null);
       setMatch({ ...match, picked, shaking: true, wrong: match.wrong + 1 });
       return;
     }
@@ -280,7 +280,7 @@ export function PracticeView({
       const session = clean ? noteSessionAnswer(true) : addCoffee();
       setCheer(
         mitunya
-          ? { line: nextPraise(), cast: castFor(matched ?? null, session.run, timerOn) }
+          ? { line: nextPraise(), cast: castFor(matched ?? null, session.run, timerOn), gag: nextGag(true) }
           : null,
       );
     }
@@ -485,10 +485,11 @@ export function PracticeView({
             })}
           </div>
           {quiz.status !== "idle" ? (
-            <div className="mt-4 rounded-2xl bg-[var(--study-wash)] p-4">
+            <div className="study-feedback mt-4 rounded-2xl bg-[var(--study-wash)] p-4">
               <p className="font-semibold">{quiz.status === "ok" ? "Так, саме так." : "Майже. Запам’ятай ось це."}</p>
-              {cheer?.line ? <p className="study-toast mt-2">{cheer.line}</p> : null}
-              <CastNote cast={cheer?.cast ?? null} />
+              {mitunya && cheer?.line ? <p className="study-toast mt-2">{cheer.line}</p> : null}
+              {mitunya ? <MitunyaGag gag={cheer?.gag ?? null} /> : null}
+              {mitunya ? <CastNote cast={cheer?.cast ?? null} /> : null}
               <p className="de mt-2 text-lg">{current.kind === "verb" ? `${current.col1} ${current.col2}` : current.phrase}</p>
               <p className="mt-1">{current.col3}</p>
               {current.example && current.kind === "verb" ? (
@@ -536,15 +537,16 @@ export function PracticeView({
           </div>
           {match.hint ? <p className="study-card mb-3 text-sm">{match.hint}</p> : null}
           {match.finished ? (
-            <div className="study-card mb-3">
+            <div className="study-card study-feedback mb-3">
               <h2 className="font-serif text-3xl">Усі пари зійшлися</h2>
               <p className="study-muted mt-2 text-sm">Похибок у цьому раунді: {match.wrong}.</p>
-              {cheer?.line ? <p className="study-toast mt-2">{cheer.line}</p> : null}
-              <CastNote cast={cheer?.cast ?? null} />
+              {mitunya && cheer?.line ? <p className="study-toast mt-2">{cheer.line}</p> : null}
+              {mitunya ? <MitunyaGag gag={cheer?.gag ?? null} /> : null}
+              {mitunya ? <CastNote cast={cheer?.cast ?? null} /> : null}
             </div>
           ) : null}
-          {!match.finished && cheer?.line && match.shaking ? (
-            <p className="study-toast mb-3">{cheer.line}</p>
+          {!match.finished && mitunya && cheer?.line && match.shaking ? (
+            <p className="study-toast study-feedback mb-3">{cheer.line}<MitunyaGag gag={cheer.gag} /></p>
           ) : null}
           <div className={`grid gap-3 md:grid-cols-3 ${match.shaking ? "study-shake" : ""}`}>
             {match.columns.map((column, index) => (
